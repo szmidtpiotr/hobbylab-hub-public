@@ -1,0 +1,31 @@
+{
+  "_komentarz": [
+    "Konfiguracja MCP dla sesji bez nadzoru (#75). Dwie różnice wobec .mcp.json:",
+    "",
+    "1. INTAKE_ONLY_REQUESTED=1 wchodzi do procesu serwera w kontenerze, więc",
+    "   intake_pending oddaje WYŁĄCZNIE pozycje zlecone przyciskiem w PWA —",
+    "   niezależnie od tego, o co poprosi model. Zmienna musi jechać przez",
+    "   docker exec -e: eksport w skrypcie na maszynie agenta nie przeżyłby ssh.",
+    "",
+    "2. Nie ma tu serwera partdb. Razem z --strict-mcp-config znaczy to, że",
+    "   automat nie ma czym dotknąć magazynu — ani do zapisu, ani do odczytu.",
+    "   Wszystko, czego potrzebuje do rozpoznania, jest na zdjęciu."
+  ],
+  "mcpServers": {
+    "bom": {
+      "command": "ssh",
+      "args": [
+        "claude@192.0.2.63",
+        "docker",
+        "exec",
+        "-i",
+        "-e",
+        "INTAKE_ONLY_REQUESTED=1",
+        "bom-agent",
+        "python",
+        "-m",
+        "bom_agent.mcp_server"
+      ]
+    }
+  }
+}

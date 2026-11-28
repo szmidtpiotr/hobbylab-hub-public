@@ -1,0 +1,19 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "hobbylab_test")
+	(symbol "Arduino_Nano_v3.x"
+		(extends "Arduino_Nano_v2.x")
+		(property "Reference" "A"
+			(at 0 0 0)
+		)
+		(property "Value" "Arduino_Nano_v3.x"
+			(at 0 0 0)
+		)
+		(property "Footprint" "Module:Arduino_Nano"
+			(at 0 0 0)
+		)
+		(property "Description" "Arduino Nano v3.x"
+			(at 0 0 0)
+		)
+	)
+)

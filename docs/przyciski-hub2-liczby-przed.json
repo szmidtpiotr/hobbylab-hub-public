@@ -1,0 +1,1774 @@
+{
+ "base": "http://192.0.2.63:8091",
+ "app": "hub2",
+ "date_desktop": "2026-11-25 13:07:05",
+ "date_phone": "2026-11-25 13:07:44",
+ "definition": "(see MEASURE_JS): per screen, the visible `.btn` elements\ninside the content area (#view; for a sheet: #sheet) - so the navigation rail,\nthe top bar, the bottom bar, the chat button and the \"nowy\" badge are outside by\nconstruction. full-size = rendered height >= 40 px; bordered = computed\nborder-top-width > 0 AND a non-transparent border colour; primary = has class\n`pri`. Also the median height of all those buttons.",
+ "rows": [
+  {
+   "id": "find",
+   "title": "Szukaj: wyniki",
+   "kind": "screen",
+   "hash": "#/find",
+   "desktop": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 4,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "find-query",
+   "title": "Szukaj: wpisana fraza (LM358)",
+   "kind": "screen",
+   "hash": "#/find?q=LM358",
+   "desktop": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 4,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "find-cats",
+   "title": "Szukaj: zakładka Kategorie",
+   "kind": "screen",
+   "hash": "#/find?tab=cats",
+   "desktop": {
+    "buttons": 4,
+    "full_size": 4,
+    "bordered": 3,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "find-boxes",
+   "title": "Szukaj: zakładka Pudełka",
+   "kind": "screen",
+   "hash": "#/find?tab=boxes",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "find-check",
+   "title": "Szukaj: lista do sprawdzenia",
+   "kind": "screen",
+   "hash": "#/find?list=check",
+   "desktop": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 4,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "find-all",
+   "title": "Szukaj: dział Wszystko",
+   "kind": "screen",
+   "hash": "#/find?sec=all",
+   "desktop": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 4,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-find-peek",
+   "title": "Podgląd części w oknie (dotknięcie wiersza)",
+   "kind": "sheet",
+   "hash": "#/find",
+   "desktop": {
+    "buttons": 25,
+    "full_size": 23,
+    "bordered": 20,
+    "primary": 1,
+    "icon": 3,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 23,
+    "full_size": 21,
+    "bordered": 18,
+    "primary": 1,
+    "icon": 3,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "card-430",
+   "title": "Karta części #430 (bogata)",
+   "kind": "screen",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 22,
+    "full_size": 21,
+    "bordered": 18,
+    "primary": 2,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 23,
+    "full_size": 22,
+    "bordered": 19,
+    "primary": 3,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "card-noloc",
+   "title": "Karta części #109 (leży poza pudełkiem)",
+   "kind": "screen",
+   "hash": "#/part/109",
+   "desktop": {
+    "buttons": 26,
+    "full_size": 25,
+    "bordered": 23,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 27,
+    "full_size": 26,
+    "bordered": 24,
+    "primary": 2,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "card-units",
+   "title": "Karta części #737 (z numerowanymi sztukami)",
+   "kind": "screen",
+   "hash": "#/part/737",
+   "desktop": {
+    "buttons": 20,
+    "full_size": 19,
+    "bordered": 18,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 21,
+    "full_size": 20,
+    "bordered": 19,
+    "primary": 2,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "card-holder",
+   "title": "Karta części #1596 (rzecz ze środkiem)",
+   "kind": "screen",
+   "hash": "#/part/1596",
+   "desktop": {
+    "buttons": 31,
+    "full_size": 30,
+    "bordered": 23,
+    "primary": 1,
+    "icon": 5,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 32,
+    "full_size": 31,
+    "bordered": 24,
+    "primary": 2,
+    "icon": 5,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-photos",
+   "title": "Karta: galeria zdjęć",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-photo-src",
+   "title": "Karta: skąd zdjęcie",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-cat",
+   "title": "Karta: zmiana kategorii",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-fields",
+   "title": "Karta: Edytuj pola",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-merge",
+   "title": "Karta: Scal z inną częścią",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-delete",
+   "title": "Karta: Usuń część (potwierdzenie)",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-review",
+   "title": "Karta: notatka dla asystenta",
+   "kind": "sheet",
+   "hash": "#/part/430"
+  },
+  {
+   "id": "sheet-card-inside-add",
+   "title": "Karta: Dodaj do środka",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-inside-into",
+   "title": "Karta: Zamontuj w…",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-unit-new",
+   "title": "Karta: Dodaj sztukę",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-unit-many",
+   "title": "Karta: Dodaj kilka sztuk",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-move",
+   "title": "Karta: Przenieś (wybór pudełka)",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-measure",
+   "title": "Karta: Zmierz testerem (tylko otwarte)",
+   "kind": "sheet",
+   "hash": "#/part/430",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-card-put",
+   "title": "Karta #109: Włóż do pudełka (wybór pudełka)",
+   "kind": "sheet",
+   "hash": "#/part/109",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "units",
+   "title": "Sztuka A1",
+   "kind": "screen",
+   "hash": "#/unit/A1",
+   "desktop": {
+    "buttons": 6,
+    "full_size": 6,
+    "bordered": 5,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 6,
+    "full_size": 6,
+    "bordered": 5,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-unit-edit",
+   "title": "Sztuka A1: edycja",
+   "kind": "sheet",
+   "hash": "#/unit/A1",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "history-part",
+   "title": "Historia części #430",
+   "kind": "screen",
+   "hash": "#/history/part/430",
+   "desktop": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 3,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 3,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "boxes",
+   "title": "Pudełka",
+   "kind": "screen",
+   "hash": "#/boxes",
+   "desktop": {
+    "buttons": 4,
+    "full_size": 4,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 4,
+    "full_size": 4,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-boxes-wizard",
+   "title": "Pudełka: kreator nowego pudełka",
+   "kind": "sheet",
+   "hash": "#/boxes",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "box",
+   "title": "Strona pudełka",
+   "kind": "screen",
+   "hash": "#/box/499",
+   "desktop": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 10,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 10,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "box-cells",
+   "title": "Strona pudełka z przegródkami",
+   "kind": "screen",
+   "hash": "#/box/227",
+   "desktop": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 10,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 10,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "box-recovery",
+   "title": "Strona pudełka odzysku",
+   "kind": "screen",
+   "hash": "#/box/9",
+   "desktop": {
+    "buttons": 6,
+    "full_size": 6,
+    "bordered": 5,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 6,
+    "full_size": 6,
+    "bordered": 5,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-box-rename",
+   "title": "Pudełko: zmiana nazwy",
+   "kind": "sheet",
+   "hash": "#/box/499",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-box-photo-src",
+   "title": "Pudełko: skąd zdjęcie",
+   "kind": "sheet",
+   "hash": "#/box/499",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-box-find",
+   "title": "Pudełko: Znajdź w pudełku",
+   "kind": "sheet",
+   "hash": "#/box/499",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-box-wizard",
+   "title": "Pudełko: kreator (nowe pod-pudełko)",
+   "kind": "sheet",
+   "hash": "#/box/499",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-box-parent",
+   "title": "Pudełko: wybór nadrzędnego",
+   "kind": "sheet",
+   "hash": "#/box/499",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sort",
+   "title": "Tryb sortowania",
+   "kind": "screen",
+   "hash": "#/sort",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-sort-pick",
+   "title": "Sortowanie: wybór pudełka",
+   "kind": "sheet",
+   "hash": "#/sort",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "add",
+   "title": "Dodaj: kolejka i propozycje",
+   "kind": "screen",
+   "hash": "#/add",
+   "desktop": {
+    "buttons": 21,
+    "full_size": 21,
+    "bordered": 8,
+    "primary": 2,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 21,
+    "full_size": 21,
+    "bordered": 8,
+    "primary": 2,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "add-item",
+   "title": "Dodaj: pozycja kolejki (okno rzeczy)",
+   "kind": "sheet",
+   "hash": "#/add/item/809",
+   "desktop": {
+    "buttons": 14,
+    "full_size": 14,
+    "bordered": 10,
+    "primary": 1,
+    "icon": 4,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 14,
+    "full_size": 14,
+    "bordered": 10,
+    "primary": 1,
+    "icon": 4,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-add-text",
+   "title": "Dodaj: opis tekstem",
+   "kind": "sheet",
+   "hash": "#/add",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-add-edit",
+   "title": "Dodaj: edycja propozycji",
+   "kind": "sheet",
+   "hash": "#/add",
+   "desktop": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 8,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 8,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-add-reject",
+   "title": "Dodaj: odrzucenie propozycji",
+   "kind": "sheet",
+   "hash": "#/add",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-add-approve-all",
+   "title": "Dodaj: zatwierdź wszystkie",
+   "kind": "sheet",
+   "hash": "#/add",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "add-manual",
+   "title": "Dodaj ręcznie",
+   "kind": "screen",
+   "hash": "#/add/manual",
+   "desktop": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 7,
+    "primary": 1,
+    "icon": 2,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-manual-pick",
+   "title": "Dodaj ręcznie: wybór pudełka",
+   "kind": "sheet",
+   "hash": "#/add/manual",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "add-series",
+   "title": "Dodaj serię",
+   "kind": "screen",
+   "hash": "#/add/series",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 2,
+    "icon": 0,
+    "median_height": 54
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 2,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-series-pick",
+   "title": "Dodaj serię: wybór pudełka",
+   "kind": "sheet",
+   "hash": "#/add/series",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "recovery",
+   "title": "Odzysk",
+   "kind": "screen",
+   "hash": "#/recovery",
+   "desktop": {
+    "buttons": 61,
+    "full_size": 57,
+    "bordered": 53,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 60,
+    "full_size": 56,
+    "bordered": 52,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "projects",
+   "title": "Projekty",
+   "kind": "screen",
+   "hash": "#/projects",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 3,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 3,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-project-new",
+   "title": "Projekty: nowy projekt",
+   "kind": "sheet",
+   "hash": "#/projects",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "board",
+   "title": "Projekt: układ tablicy (domyślny)",
+   "kind": "screen",
+   "hash": "#/project/4",
+   "desktop": {
+    "buttons": 53,
+    "full_size": 53,
+    "bordered": 29,
+    "primary": 2,
+    "icon": 19,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 52,
+    "full_size": 52,
+    "bordered": 28,
+    "primary": 2,
+    "icon": 19,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "project",
+   "title": "Projekt: układ klasyczny",
+   "kind": "screen",
+   "hash": "#/project/4",
+   "desktop": {
+    "buttons": 52,
+    "full_size": 52,
+    "bordered": 30,
+    "primary": 2,
+    "icon": 20,
+    "median_height": 40
+   },
+   "phone": {
+    "buttons": 51,
+    "full_size": 51,
+    "bordered": 29,
+    "primary": 2,
+    "icon": 20,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-project-more",
+   "title": "Projekt: menu ⋯",
+   "kind": "sheet",
+   "hash": "#/project/4",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-project-cover",
+   "title": "Projekt: okładka",
+   "kind": "sheet",
+   "hash": "#/project/4",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-project-link",
+   "title": "Projekt: nowe łącze",
+   "kind": "sheet",
+   "hash": "#/project/4",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "project-pick",
+   "title": "Projekt: zbieranie części",
+   "kind": "screen",
+   "hash": "#/project/4/pick",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "assembly",
+   "title": "Projekt: mapa montażu",
+   "kind": "screen",
+   "hash": "#/project/4/assembly",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "shopping",
+   "title": "Lista zakupów",
+   "kind": "screen",
+   "hash": "#/shopping",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "assistant",
+   "title": "Asystent",
+   "kind": "screen",
+   "hash": "#/assistant",
+   "desktop": {
+    "buttons": 9,
+    "full_size": 9,
+    "bordered": 8,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 9,
+    "full_size": 9,
+    "bordered": 8,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-assistant-rateall",
+   "title": "Asystent: oceń wszystkie",
+   "kind": "sheet",
+   "hash": "#/assistant",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "history",
+   "title": "Historia",
+   "kind": "screen",
+   "hash": "#/history",
+   "desktop": {
+    "buttons": 52,
+    "full_size": 52,
+    "bordered": 51,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 52,
+    "full_size": 52,
+    "bordered": 51,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings",
+   "title": "Ustawienia: ekran główny",
+   "kind": "screen",
+   "hash": "#/settings",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings-suppliers",
+   "title": "Ustawienia: suppliers",
+   "kind": "screen",
+   "hash": "#/settings/suppliers",
+   "desktop": {
+    "buttons": 17,
+    "full_size": 17,
+    "bordered": 7,
+    "primary": 3,
+    "icon": 3,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 17,
+    "full_size": 17,
+    "bordered": 7,
+    "primary": 3,
+    "icon": 3,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings-assistant",
+   "title": "Ustawienia: assistant",
+   "kind": "screen",
+   "hash": "#/settings/assistant",
+   "desktop": {
+    "buttons": 8,
+    "full_size": 8,
+    "bordered": 8,
+    "primary": 6,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 8,
+    "full_size": 8,
+    "bordered": 8,
+    "primary": 6,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings-modules",
+   "title": "Ustawienia: modules",
+   "kind": "screen",
+   "hash": "#/settings/modules",
+   "desktop": {
+    "buttons": 7,
+    "full_size": 7,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 7,
+    "full_size": 7,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings-storage",
+   "title": "Ustawienia: storage",
+   "kind": "screen",
+   "hash": "#/settings/storage",
+   "desktop": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 9,
+    "primary": 7,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 11,
+    "full_size": 11,
+    "bordered": 9,
+    "primary": 7,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings-data",
+   "title": "Ustawienia: data",
+   "kind": "screen",
+   "hash": "#/settings/data",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 3,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 3,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "settings-look",
+   "title": "Ustawienia: look",
+   "kind": "screen",
+   "hash": "#/settings/look",
+   "desktop": {
+    "buttons": 0,
+    "full_size": 0,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 0
+   },
+   "phone": {
+    "buttons": 0,
+    "full_size": 0,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 0
+   }
+  },
+  {
+   "id": "welcome",
+   "title": "Ekran powitalny",
+   "kind": "screen",
+   "hash": "#/welcome",
+   "desktop": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 1,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 1,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "camera",
+   "title": "Moduł: kamera stołu (ekran startowy)",
+   "kind": "screen",
+   "hash": "#/module/camera",
+   "desktop": {
+    "buttons": 29,
+    "full_size": 29,
+    "bordered": 24,
+    "primary": 1,
+    "icon": 8,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 29,
+    "full_size": 29,
+    "bordered": 24,
+    "primary": 1,
+    "icon": 8,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "camera-photos",
+   "title": "Moduł: kamera, zdjęcia",
+   "kind": "screen",
+   "hash": "#/module/camera/photos",
+   "desktop": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 5,
+    "full_size": 5,
+    "bordered": 2,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "camera-recovery",
+   "title": "Moduł: kamera, odzysk",
+   "kind": "screen",
+   "hash": "#/module/camera/recovery",
+   "phone": {
+    "buttons": 10,
+    "full_size": 10,
+    "bordered": 8,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "camera-settings",
+   "title": "Moduł: kamera, ustawienia",
+   "kind": "screen",
+   "hash": "#/module/camera/settings",
+   "phone": {
+    "buttons": 14,
+    "full_size": 14,
+    "bordered": 6,
+    "primary": 2,
+    "icon": 6,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "tester",
+   "title": "Moduł: tester układów",
+   "kind": "screen",
+   "hash": "#/module/tester",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 64
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 64
+   }
+  },
+  {
+   "id": "battery",
+   "title": "Moduł: tester akumulatorów",
+   "kind": "screen",
+   "hash": "#/module/battery",
+   "desktop": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 2,
+    "full_size": 2,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "notfound",
+   "title": "Nieznany adres",
+   "kind": "screen",
+   "hash": "#/nie-ma-takiego-ekranu",
+   "desktop": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   },
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 1,
+    "primary": 0,
+    "icon": 0,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-find-filters",
+   "title": "Okno Filtry (tylko telefon)",
+   "kind": "sheet",
+   "hash": "#/find",
+   "phone": {
+    "buttons": 4,
+    "full_size": 4,
+    "bordered": 3,
+    "primary": 1,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "sheet-more",
+   "title": "Okno Więcej (telefon)",
+   "kind": "sheet",
+   "hash": "#/find",
+   "phone": {
+    "buttons": 1,
+    "full_size": 1,
+    "bordered": 0,
+    "primary": 0,
+    "icon": 1,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "add-manual-1",
+   "title": "Dodaj ręcznie, telefon: krok 1 (co to jest)",
+   "kind": "screen",
+   "hash": "#/add/manual"
+  },
+  {
+   "id": "add-manual-2",
+   "title": "Dodaj ręcznie, telefon: krok 2",
+   "kind": "sheet",
+   "hash": "#/add/manual",
+   "phone": {
+    "buttons": 8,
+    "full_size": 8,
+    "bordered": 3,
+    "primary": 1,
+    "icon": 2,
+    "median_height": 44
+   }
+  },
+  {
+   "id": "add-manual-3",
+   "title": "Dodaj ręcznie, telefon: krok 3",
+   "kind": "sheet",
+   "hash": "#/add/manual",
+   "phone": {
+    "buttons": 3,
+    "full_size": 3,
+    "bordered": 2,
+    "primary": 1,
+    "icon": 0,
+    "median_height": 44
+   }
+  }
+ ],
+ "aborted_writes": {
+  "desktop": 0,
+  "phone": 0,
+  "phone360": 0
+ }
+}

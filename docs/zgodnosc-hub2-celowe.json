@@ -1,0 +1,3710 @@
+{
+  "_help": "Wpisy o celowych zmianach hub2 względem starego interfejsu. Pola: type (route, sheet, action, form, i18n), name, status (zmieniona celowo albo usunięta celowo), proposal (np. P3.2), reason (jedno zdanie po polsku), opcjonalnie replaced_by (nazwa nowej pozycji, gdy przemianowano). Po zmianie: uv run python scripts/parity_hub2.py --write-ledger. Opis krok po kroku: docs/zgodnosc-hub2.md.",
+  "entries": [
+    {
+      "type": "route",
+      "name": "add",
+      "status": "zmieniona celowo",
+      "proposal": "P1.6",
+      "reason": "Na telefonie ekran „Do dodania” ma jedno wejście (przycisk „Dodaj” na dolnym pasku, teraz z licznikiem); zdublowany wpis „Do dodania” z menu „Więcej” usunięty."
+    },
+    {
+      "type": "action",
+      "name": "sheet-close",
+      "status": "zmieniona celowo",
+      "proposal": "P3.3",
+      "reason": "Okno, w którym coś wpisano i nie zapisano, pyta „Odrzucić zmiany?” przy kliknięciu w tło, krzyżyku, Escape, przeciągnięciu w dół i zmianie strony; przycisk „Anuluj” w oknie i zapis zamykają jak dotąd."
+    },
+    {
+      "type": "sheet",
+      "name": "item-delete",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Okno „Usunąć to zdjęcie z kolejki?” zastąpiło drugie stuknięcie w ten sam przycisk kosza; usunięcie z kolejki nadal jest dostępne."
+    },
+    {
+      "type": "sheet",
+      "name": "q-delete-many",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Okno z pytaniem o usunięcie zaznaczonych zastąpiło drugie stuknięcie w przycisk „Usuń zaznaczone”."
+    },
+    {
+      "type": "sheet",
+      "name": "unit-delete",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie sztuki jest zapisane w Historii, więc działa od razu z dymkiem „Cofnij” zamiast okna z pytaniem."
+    },
+    {
+      "type": "sheet",
+      "name": "unit-m-delete",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie pomiaru jest zapisane w Historii, więc działa od razu z dymkiem „Cofnij” zamiast okna z pytaniem."
+    },
+    {
+      "type": "action",
+      "name": "item-delete-yes",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Przycisk potwierdzenia z okna zniknął razem z oknem; usuwa drugie stuknięcie w kosz."
+    },
+    {
+      "type": "action",
+      "name": "q-delete-many-yes",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Przycisk potwierdzenia z okna zniknął razem z oknem; usuwa drugie stuknięcie w „Usuń zaznaczone”."
+    },
+    {
+      "type": "action",
+      "name": "unit-delete-yes",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Przycisk potwierdzenia z okna zniknął razem z oknem; sztuka znika od razu, a „Cofnij” w dymku ją przywraca."
+    },
+    {
+      "type": "action",
+      "name": "unit-m-delete-yes",
+      "status": "usunięta celowo",
+      "proposal": "P3.1",
+      "reason": "Przycisk potwierdzenia z okna zniknął razem z oknem; pomiar znika od razu, a „Cofnij” w dymku go przywraca."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.create_q",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Pytanie o założenie pudełka zastąpiło drugie stuknięcie w przycisk (napis „Stuknij jeszcze raz, by dodać pudełko”); klucz zostaje w plikach tekstów, ale nie jest już używany."
+    },
+    {
+      "type": "i18n",
+      "name": "add.queue.remove_body",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Okno usunięcia z kolejki zniknęło, tekst jest zbędny; klucz zostaje w plikach tekstów, ale nie jest już używany."
+    },
+    {
+      "type": "i18n",
+      "name": "add.queue.remove_title",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Okno usunięcia z kolejki zniknęło, tytuł jest zbędny; klucz zostaje w plikach tekstów, ale nie jest już używany."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.shot_del_q",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Okno przeglądarki przy usuwaniu ujęcia zastąpiło drugie stuknięcie w „×”; klucz zostaje w plikach tekstów, ale nie jest już używany."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.delete_sure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Okno usunięcia sztuki zniknęło; sztukę przywraca „Cofnij”; klucz zostaje w plikach tekstów, ale nie jest już używany."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.m_delete_sure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Okno usunięcia pomiaru zniknęło; pomiar przywraca „Cofnij”; klucz zostaje w plikach tekstów, ale nie jest już używany."
+    },
+    {
+      "type": "action",
+      "name": "item-delete",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Kosz przy pozycji kolejki wymaga drugiego stuknięcia zamiast okna z pytaniem. Etap 3B: w grupie zamówienia kosz jest pozycją menu „⋯ Więcej: zamówienie” (na dole, czerwoną, z drugim stuknięciem); w wierszu kolejki zdjęć to ikona kosza."
+    },
+    {
+      "type": "action",
+      "name": "q-delete-sel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "„Usuń zaznaczone” wymaga drugiego stuknięcia zamiast okna z pytaniem. Etap 3B: cichy czerwony przycisk z koszem."
+    },
+    {
+      "type": "action",
+      "name": "thing-discard",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "„Wyrzuć tę rzecz” wymaga drugiego stuknięcia i usuwa od razu, bez okna. Etap 3B: jeden cichy czerwony przycisk „Usuń rzecz” w stopce okna, po lewej."
+    },
+    {
+      "type": "action",
+      "name": "thing-shot-del",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie ujęcia wymaga drugiego stuknięcia zamiast okna przeglądarki. Etap 3B: okrągła ikona kosza na dużym zdjęciu okna rzeczy (działa na pokazane ujęcie), nie znak × przy miniaturze."
+    },
+    {
+      "type": "action",
+      "name": "unit-delete",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie sztuki działa od razu i pokazuje dymek „Cofnij”."
+    },
+    {
+      "type": "action",
+      "name": "unit-m-delete",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie pomiaru działa od razu i pokazuje dymek „Cofnij”."
+    },
+    {
+      "type": "action",
+      "name": "inv-sec-del",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Po usunięciu działu pojawia się dymek „Cofnij” (sprawdzone: cofnięcie przywraca też pudełka)."
+    },
+    {
+      "type": "action",
+      "name": "pins-unlink",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Odłączenie opisu wyprowadzeń wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "pins-cancel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Odwołanie zaplanowanego zlecenia wymaga drugiego stuknięcia. Od P3.13 przycisk nazywa się „Odwołaj” (common.call_off), bo „Anuluj” zostaje tylko w stopce formularza."
+    },
+    {
+      "type": "action",
+      "name": "review-cancel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Odwołanie analizy wymaga drugiego stuknięcia; uzbrojenie przeżywa odświeżanie karty co 3 s. Od P3.13 przycisk nazywa się „Odwołaj” (common.call_off), bo „Anuluj” zostaje tylko w stopce formularza."
+    },
+    {
+      "type": "action",
+      "name": "sort-plan-drop",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "„Nie tu” wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "meas-detach",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Odpięcie pomiaru wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "outbox-drop",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Wyrzucenie zdjęcia czekającego w telefonie wymaga drugiego stuknięcia. Etap 3B: cichy czerwony przycisk z koszem."
+    },
+    {
+      "type": "action",
+      "name": "cover-clear",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie okładki projektu wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "gh-remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie klucza GitHub wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "rec2-delq",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie pytania przy płytce wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "cs-preset-del",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie zapisanego ustawienia obrazu wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "bench-forget",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Odłączenie stanowiska używa wspólnego mechanizmu drugiego stuknięcia, odpornego na odświeżanie ekranu."
+    },
+    {
+      "type": "action",
+      "name": "cam-trash-empty",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Opróżnienie kosza używa wspólnego mechanizmu drugiego stuknięcia, odpornego na odświeżanie ekranu."
+    },
+    {
+      "type": "action",
+      "name": "rec2-remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie płytki z odzysku używa wspólnego mechanizmu drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "cs-remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Usunięcie kamery używa wspólnego mechanizmu drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "order-approve-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Zatwierdzenie całego zamówienia wymaga drugiego stuknięcia zamiast okna przeglądarki. Etap 3B: to przycisk główny grupy zamówienia po przyjściu paczki (bez ikony). P5.8: zapisuje też miejsca pokazane na pozycjach (bez etykiet) i podaje w dymku, ile trafia do pudełek."
+    },
+    {
+      "type": "action",
+      "name": "prop-line-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.6",
+      "reason": "„Włóż tutaj” linii zamówienia to „Tu” wspólnej karty miejsca (ten sam PATCH {location}); proponowane nowe pudełko nie powstaje już po drugim stuknięciu, tylko w kreatorze z tą nazwą."
+    },
+    {
+      "type": "action",
+      "name": "prop-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.6",
+      "reason": "„Włóż tutaj” rzeczy to „Tu” wspólnej karty miejsca (ten sam zapis POST …/location); proponowane nowe pudełko nie powstaje już po drugim stuknięciu, tylko w kreatorze z tą nazwą."
+    },
+    {
+      "type": "action",
+      "name": "tst-memsize",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Próba rozmiaru pamięci pyta w oknie aplikacji, co się stanie, i rusza dopiero z przycisku „Zapisz do kości”."
+    },
+    {
+      "type": "action",
+      "name": "tst-flash",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Wgranie firmware pyta w oknie aplikacji, co się stanie, i rusza dopiero z przycisku „Wgraj firmware”."
+    },
+    {
+      "type": "form",
+      "name": "ai-key",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Enter w polu klucza zapisuje klucz; „Usuń klucz” jest osobnym przyciskiem z drugim stuknięciem (dawniej Enter kasował zapisany klucz)."
+    },
+    {
+      "type": "form",
+      "name": "inv-cat-merge",
+      "status": "zmieniona celowo",
+      "proposal": "P3.1",
+      "reason": "Po scaleniu kategorii pojawia się dymek „Cofnij”."
+    },
+    {
+      "type": "i18n",
+      "name": "box.loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.lot_loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.photo_remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "field.what",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: „Co to jest” miało dwa znaczenia, więc dostało dwa napisy: „Nazwa” i „Opis” (reguła 6)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.new_top",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.loose_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.empty",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.find_put",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "quick.done",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: zapis to „Zapisz”, a przycisk, który tylko zamyka okno, to „Zamknij” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.put",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.dropped",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.new_title",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug_create",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.queue.remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.queue.removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.step.what",
+      "status": "zmieniona celowo",
+      "proposal": "P5.4",
+      "reason": "Nagłówki kart ręcznego dodawania bez numerów kroków („Nazwa”, „Ilość”, „Pudełko”, „Więcej pól · opcjonalne”) — na telefonie nie ma już kreatora."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.step.where",
+      "status": "zmieniona celowo",
+      "proposal": "P5.4",
+      "reason": "Nagłówki kart ręcznego dodawania bez numerów kroków („Nazwa”, „Ilość”, „Pudełko”, „Więcej pól · opcjonalne”) — na telefonie nie ma już kreatora."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.same_part_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.box_other",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.new_board",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3). Etap 3B: „Dodaj płytkę z kamery” → „Dodaj płytkę”."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.other_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.place_to",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.place",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "set.store.remove_last",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "hist.removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "proj.none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "proj.remove_line",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.remove_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.done",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: zapis to „Zapisz”, a przycisk, który tylko zamyka okno, to „Zamknij” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.tip.marker",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.u.marker_del",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.u.marker_del_n",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.u.markers_clear",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cs.remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cs.removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec2.new_board",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec2.new_board_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec2.remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec2.stage.rejected",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "bench.remove_dev",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.box_pick",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.box_new",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.slot_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.done",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: zapis to „Zapisz”, a przycisk, który tylko zamyka okno, to „Zamknij” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.recognize",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: zapis to „Zapisz”, a przycisk, który tylko zamyka okno, to „Zamknij” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.discard",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1). Etap 3B: „Usuń tę rzecz” → „Usuń rzecz”."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.discard_slot",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1). Etap 3B: „Usuń — uszkodzone albo niewarte (zwolni …)” → „Usuń rzecz”; dawny opis w podpowiedzi (thing.discard_slot_tip)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.assign_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.create",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.put",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.body",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.btn",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.new_btn",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.title",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "out.blocked",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "out.drop",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "out.refused",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pins.unlink",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.fill_from_loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.none_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "set.home.key_bad",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "welcome.finish",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: ostatni krok powitania nic nie zapisuje, więc nazywa się „Zacznij”, nie „Gotowe” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.file_kind",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: „Co to jest” zostaje wolne dla jednego znaczenia; rodzaj pliku nazywa się „Rodzaj pliku” (reguła 6)."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.rev_record",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: zapis to „Zapisz”, a przycisk, który tylko zamyka okno, to „Zamknij” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "set.inv.new",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "set.inv.create",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.next_one",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tylko pokazuje następną sztukę, nie odkłada niczego, więc „Odłóż” było mylące (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.name_first",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "cover.remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "cover.removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.size_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.grid_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.wall_take",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.new_for_piece",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.drag_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.moved",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.select_none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.undone",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "ast.api_key_clear",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pick.new_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxf.move_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "pick.title_parent",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug_move",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.other",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "hist.what.removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.taken_out",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.moved",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.stays_loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.unboxed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.photo_removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.file_removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.photo_removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.link_removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pl.line_removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "common.tap_again",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "tip.box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "tip.loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "proj.line_more",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.plan_new_n",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.bulk_q_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.delete_sel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.deleted_n",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.many_plan",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "set.inv.bags_title",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.bags",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "ai_note.title",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: pole uwag części nazywa się „Uwagi” wszędzie (reguła 5)."
+    },
+    {
+      "type": "i18n",
+      "name": "pb.wide",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "pb.narrow",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "pb.drag",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "pb.drop_top",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: miejsce przechowywania to „pudełko”, nie „pojemnik” (reguła 4)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.promote",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.line_remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.out_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.out_loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.promote_go",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.taken",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: wkładanie, przenoszenie, brak pudełka i wybór pudełka mają po jednym słowie (reguła 7)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.line_removed",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: usuwanie to zawsze „Usuń” (po angielsku „Delete”), „Odrzuć” tylko przy propozycji asystenta (reguła 1)."
+    },
+    {
+      "type": "i18n",
+      "name": "pick.bag_done",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: zapis to „Zapisz”, a przycisk, który tylko zamyka okno, to „Zamknij” (reguła 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.new_title",
+      "status": "zmieniona celowo",
+      "proposal": "P3.2",
+      "reason": "Nazwy: przycisk tworzący rzecz to „Dodaj + rzecz”, tytuł okna to „Nowe …” (reguła 3)."
+    },
+    {
+      "type": "action",
+      "name": "part-peek",
+      "status": "zmieniona celowo",
+      "proposal": "P3.4",
+      "reason": "Dotknięcie nazwy części otwiera pełną kartę, a reszta wiersza okno podglądu (Szukaj, pudełko, tryb Sortuj, w tym pudełku, lista Dodane, kroki montażu, projekt, Odzysk, Historia, Seria); w otwartym oknie i na stronie karty dotknięcie wiersza nic nie robi."
+    },
+    {
+      "type": "action",
+      "name": "back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "„Wróć” na pełnych ekranach cofa do strony, z której przyszedłeś, tylko gdy w tej karcie jest wcześniejsza strona huba (numer w historii); przy bezpośrednim linku, kodzie QR albo wejściu z innej witryny prowadzi do stałego rodzica (np. Szukaj części), zamiast wychodzić z aplikacji."
+    },
+    {
+      "type": "action",
+      "name": "thing-back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk cofania w oknie ma jeden wygląd i jedno słowo „Wstecz”, stoi w tym samym miejscu (lewy górny róg okna, naprzeciw krzyżyka) i wraca do swojego poprzedniego kroku; gdy w oknie są niezapisane zmiany, najpierw pyta „Odrzucić zmiany?”."
+    },
+    {
+      "type": "action",
+      "name": "meas-back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk cofania w oknie ma jeden wygląd i jedno słowo „Wstecz”, stoi w tym samym miejscu (lewy górny róg okna, naprzeciw krzyżyka) i wraca do swojego poprzedniego kroku; gdy w oknie są niezapisane zmiany, najpierw pyta „Odrzucić zmiany?”."
+    },
+    {
+      "type": "action",
+      "name": "vf-back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk cofania w oknie ma jeden wygląd i jedno słowo „Wstecz”, stoi w tym samym miejscu (lewy górny róg okna, naprzeciw krzyżyka) i wraca do swojego poprzedniego kroku; gdy w oknie są niezapisane zmiany, najpierw pyta „Odrzucić zmiany?”."
+    },
+    {
+      "type": "action",
+      "name": "wiz-back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk cofania w oknie ma jeden wygląd i jedno słowo „Wstecz”, stoi w tym samym miejscu (lewy górny róg okna, naprzeciw krzyżyka) i wraca do swojego poprzedniego kroku; gdy w oknie są niezapisane zmiany, najpierw pyta „Odrzucić zmiany?”."
+    },
+    {
+      "type": "action",
+      "name": "merge-open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk „Wybierz inną” w oknie potwierdzenia scalenia stał się wspólnym przyciskiem „Wstecz” w lewym górnym rogu okna i nadal wraca do wyboru drugiej części; przy niezapisanych zmianach pyta „Odrzucić zmiany?”. P4.3: otwiera wspólne okno „Wskaż część” (choose-part) zamiast osobnego okna."
+    },
+    {
+      "type": "action",
+      "name": "welcome-back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk „Wstecz” na ekranie powitalnym ma wspólny wygląd i słowo, jako pierwszy w rzędzie przycisków kroku."
+    },
+    {
+      "type": "action",
+      "name": "manual-go",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4) — nie ma kroków, między którymi trzeba przechodzić."
+    },
+    {
+      "type": "action",
+      "name": "cam-trash-mode",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Powrót z kosza zdjęć to wspólny link „Wróć” na początku wiersza nawigacji (nadal przełącza widok kosza), zamiast przycisku „← Wróć do zdjęć” po prawej."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.back_photos",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Powrót z kosza zdjęć używa wspólnego słowa „Wróć”.",
+      "replaced_by": "common.back_page"
+    },
+    {
+      "type": "i18n",
+      "name": "card.back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Link powrotu na stronach ma jedno wspólne słowo „Wróć”.",
+      "replaced_by": "common.back_page"
+    },
+    {
+      "type": "i18n",
+      "name": "card.merge_back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Cofnięcie w oknie scalenia ma wspólne słowo „Wstecz” zamiast „Wybierz inną”.",
+      "replaced_by": "common.back"
+    },
+    {
+      "type": "i18n",
+      "name": "hist.to_part",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Przycisk „Wróć do karty” w Historii jednej części zastąpił wspólny link „Wróć” z powrotem do karty.",
+      "replaced_by": "common.back_page"
+    },
+    {
+      "type": "i18n",
+      "name": "manual.back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Cofnięcie o krok ma wspólne słowo „Wstecz”.",
+      "replaced_by": "common.back"
+    },
+    {
+      "type": "i18n",
+      "name": "thing.back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Cofnięcie w oknach ma wspólne słowo „Wstecz” zamiast „Wróć”.",
+      "replaced_by": "common.back"
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.5",
+      "reason": "Cofnięcie w kreatorze pudełka ma wspólne słowo „Wstecz”.",
+      "replaced_by": "common.back"
+    },
+    {
+      "type": "sheet",
+      "name": "unit-label",
+      "status": "usunięta celowo",
+      "proposal": "P3.6",
+      "reason": "Etykieta sztuki otwiera się w tym samym oknie co etykieta części i pudełka.",
+      "replaced_by": "label"
+    },
+    {
+      "type": "action",
+      "name": "unit-label-tpl",
+      "status": "usunięta celowo",
+      "proposal": "P3.6",
+      "reason": "Wybór rozmiaru etykiety sztuki jest teraz listą w wspólnym oknie etykiety."
+    },
+    {
+      "type": "action",
+      "name": "unit-label-print",
+      "status": "usunięta celowo",
+      "proposal": "P3.6",
+      "reason": "Drukowanie etykiety sztuki robi przycisk „Drukuj” we wspólnym oknie etykiety."
+    },
+    {
+      "type": "action",
+      "name": "unit-label",
+      "status": "zmieniona celowo",
+      "proposal": "P3.6",
+      "reason": "Przycisk „Etykieta” na stronie sztuki otwiera wspólne okno etykiety zamiast osobnego okna."
+    },
+    {
+      "type": "action",
+      "name": "label-open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.6",
+      "reason": "Przycisk „Etykieta” bierze numer części z przycisku, a nie tylko z otwartej karty. (P3.15) Na karcie części „Etykieta…” stoi w menu „⋯ Więcej: część”; okno etykiety to samo."
+    },
+    {
+      "type": "form",
+      "name": "label",
+      "status": "zmieniona celowo",
+      "proposal": "P3.6",
+      "reason": "Formularz etykiety obsługuje teraz także sztuki (rozmiar, podgląd, drukowanie)."
+    },
+    {
+      "type": "i18n",
+      "name": "bag.ask_print",
+      "status": "zmieniona celowo",
+      "proposal": "P3.6",
+      "reason": "Przycisk otwierający okno etykiety nazywa się wszędzie „Etykieta”.",
+      "replaced_by": "label.button"
+    },
+    {
+      "type": "i18n",
+      "name": "unit.tpl.*",
+      "status": "usunięta celowo",
+      "proposal": "P3.6",
+      "reason": "Rozmiar etykiety sztuki wybiera się teraz z listy wspólnego okna etykiety."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.tpl.bag",
+      "status": "zmieniona celowo",
+      "proposal": "P3.6",
+      "reason": "Rozmiar etykiety sztuki wybiera się teraz z listy wspólnego okna etykiety.",
+      "replaced_by": "label.tpl.bag"
+    },
+    {
+      "type": "i18n",
+      "name": "unit.tpl.strip",
+      "status": "zmieniona celowo",
+      "proposal": "P3.6",
+      "reason": "Rozmiar etykiety sztuki wybiera się teraz z listy wspólnego okna etykiety.",
+      "replaced_by": "label.tpl.strip"
+    },
+    {
+      "type": "action",
+      "name": "cam-home-save",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-del-one",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-del-sel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-restore",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-open-folder",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-copy",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-undo",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "cam-undo-gallery",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Wynik tej czynności (udało się albo błąd) pojawia się jako dymek na dole zamiast w pasku stanu kamery; pełny zapis nadal jest w „Log”."
+    },
+    {
+      "type": "action",
+      "name": "tst-test",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Błąd uruchomienia testera pokazuje czerwony dymek zamiast czerwonej linijki nad zakładkami; ta sama czynność nie ruszy drugi raz, a „Anuluj” działa przez cały bieg."
+    },
+    {
+      "type": "action",
+      "name": "tst-identify",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Błąd uruchomienia testera pokazuje czerwony dymek zamiast czerwonej linijki nad zakładkami; ta sama czynność nie ruszy drugi raz, a „Anuluj” działa przez cały bieg."
+    },
+    {
+      "type": "action",
+      "name": "tst-component",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Błąd uruchomienia testera pokazuje czerwony dymek zamiast czerwonej linijki nad zakładkami; ta sama czynność nie ruszy drugi raz, a „Anuluj” działa przez cały bieg."
+    },
+    {
+      "type": "action",
+      "name": "tst-probe",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Błąd sondowania pokazuje czerwony dymek zamiast czerwonej linijki w ustawieniach testera."
+    },
+    {
+      "type": "form",
+      "name": "pick-number",
+      "status": "zmieniona celowo",
+      "proposal": "P3.7",
+      "reason": "Błąd zaznaczenia części pokazuje czerwony dymek zamiast karty „błąd” nad listą, a drugie wysłanie tego samego formularza jest ignorowane."
+    },
+    {
+      "type": "action",
+      "name": "part-measure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta części: przycisk z dolnego rzędu przeszedł do menu „⋯ Więcej: część” (nagłówek karty); czynność i jej obsługa są te same. Napis „Zmierz testerem…” bez znaczka ⚡."
+    },
+    {
+      "type": "action",
+      "name": "share-part",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta części: przycisk z dolnego rzędu przeszedł do menu „⋯ Więcej: część” (nagłówek karty); czynność i jej obsługa są te same. Pozycja pojawia się tylko tam, gdzie przeglądarka umie udostępniać."
+    },
+    {
+      "type": "action",
+      "name": "delete-ask",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta części: przycisk z dolnego rzędu przeszedł do menu „⋯ Więcej: część” (nagłówek karty); czynność i jej obsługa są te same. Pozycja stoi ostatnia, pod kreską, czerwona; otwiera to samo okno z przepisaniem nazwy części, samo nic nie usuwa."
+    },
+    {
+      "type": "action",
+      "name": "inside-into",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta części: przycisk z dolnego rzędu przeszedł do menu „⋯ Więcej: część” (nagłówek karty); czynność i jej obsługa są te same. „Zamontuj w…” stoi w menu „⋯”, nie przy miejscu części. P4.3: otwiera wspólne okno „Wskaż część” (choose-part) zamiast osobnego okna."
+    },
+    {
+      "type": "action",
+      "name": "move-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Karta części: „Przenieś” i „Wyjmij” z dwóch przycisków są scalone w jedną kontrolkę miejsca „Zmień miejsce…”; „Przenieś do innego…” jest jej pierwszą pozycją i otwiera ten sam wybór pudełka. Od P4.5 otwiera wspólne okno „Gdzie położyć?” (choose-place): na górze inne miejsca części i propozycja asystenta, wiersz „Wyjmij z pudełka” = wyjęcie z pudełka (jak unbox); z dymka odpowiedzi asystenta (dawne part-move-suggested) z rozwiniętym proponowanym pudełkiem."
+    },
+    {
+      "type": "action",
+      "name": "unbox",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Karta części: „Wyjmij” przeszło do menu kontrolki miejsca „Zmień miejsce…” jako „Wyjmij z pudełka”; działa od razu i pokazuje dymek „Cofnij”, jak dotąd."
+    },
+    {
+      "type": "action",
+      "name": "unit-track",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta części: przycisk „Śledź sztuki” nigdy nie był pokazywany (canTrack zawsze fałsz), więc jego wywołanie usunięto z dolnego rzędu; sekcja „Sztuki” jest na każdej karcie."
+    },
+    {
+      "type": "i18n",
+      "name": "card.low_off",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Przełącznik „Kończy się” ma zawsze ten sam napis, a stan mówi aria-pressed; napis „Już się nie kończy” nie jest używany."
+    },
+    {
+      "type": "i18n",
+      "name": "card.move",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "„Przenieś” jako osobny przycisk karty scalone w kontrolkę „Zmień miejsce…” (pozycja „Przenieś do innego…”)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.take_out",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "„Wyjmij” jako osobny przycisk karty scalone w kontrolkę „Zmień miejsce…” (pozycja „Wyjmij z pudełka”)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.unbox",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Podpowiedź przycisku „Wyjmij” zbędna: pozycja menu „Wyjmij z pudełka” ma pełny napis."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.track",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Przycisk „Śledź sztuki” na karcie nie istnieje (martwy kod usunięty)."
+    },
+    {
+      "type": "i18n",
+      "name": "card.measure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Napis w menu „⋯” karty: „Zmierz testerem…” (wielokropek, bo otwiera okno); znaczek ⚡ zdjęty."
+    },
+    {
+      "type": "i18n",
+      "name": "card.put_in_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Kontrolka miejsca: „Włóż do pudełka…” (wielokropek, bo od razu otwiera wybór pudełka)."
+    },
+    {
+      "type": "action",
+      "name": "part-photo-src",
+      "status": "zmieniona celowo",
+      "proposal": "P4.1",
+      "reason": "Karta części: „Dodaj zdjęcie” to okrągła ikona aparatu na zdjęciu (P3.14; bez zdjęcia duże przerywane pole), a od etapu 4 otwiera wspólne okno wyboru zdjęcia (każda kamera stołu osobnym wierszem, „Ze zdjęć stołu”, aparat, plik) zamiast własnego okna karty; zapis zdjęcia części bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "photo-main",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Karta części i galeria: „Ustaw jako główne” to ikona gwiazdki na zdjęciu (tylko dla własnego zdjęcia, które nie jest główne)."
+    },
+    {
+      "type": "action",
+      "name": "photo-del",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Karta części i galeria: „Usuń zdjęcie” to ikona kosza na zdjęciu; działa od razu, z dymkiem „Cofnij”, jak dotąd."
+    },
+    {
+      "type": "action",
+      "name": "fields",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Karta części: „Edytuj pola” to cichy przycisk „Edytuj” w pasku przy tytule (dawny dolny rząd czynności zniknął)."
+    },
+    {
+      "type": "action",
+      "name": "low",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Karta części: „Kończy się” to cichy przełącznik z aria-pressed, zawsze z tym samym napisem, w rzędzie edycji ilości."
+    },
+    {
+      "type": "action",
+      "name": "review-note",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Karta części: przycisk „Napisz notatkę i przeanalizuj ponownie” / „Nowa notatka i ponowna analiza” w sekcji „Uwagi” zastąpiła jedna kontrolka „Asystent” w nagłówku karty; gdy czat działa, to znaczek „Przeanalizuj z notatką” (notatka w polu czatu, karta „Zrób / Nie”, ten sam serwerowy zapis), a gdy nie działa — pozycja „Przeanalizuj z notatką…” w menu zapasowym, która otwiera to samo okno notatki.",
+      "replaced_by": "assistant"
+    },
+    {
+      "type": "action",
+      "name": "rate-again",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Karta części: ikonę „?” („Oceń ponownie” / „Zleć ocenę”) w sekcji „Przydatność” zastąpiła kontrolka „Asystent”: znaczek czatu „Oceń ponownie” / „Oceń przydatność” albo ta sama czynność w menu zapasowym, gdy czat nie działa; przy braku oceny w sekcji jest link „Poproś Asystenta”.",
+      "replaced_by": "assistant"
+    },
+    {
+      "type": "action",
+      "name": "ast-datasheet-one",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Karta części: przycisk „Zleć asystentowi” w sekcji „Datasheet i sklepy” zastąpiła kontrolka „Asystent”: znaczek czatu „Znajdź datasheet” albo ta sama czynność w menu zapasowym; w pustej sekcji zostaje link „Poproś Asystenta”, który tylko otwiera tę kontrolkę.",
+      "replaced_by": "assistant"
+    },
+    {
+      "type": "action",
+      "name": "pins-describe",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Karta części: przycisk „Opisz z asystentem” w sekcji „Piny” zastąpiła kontrolka „Asystent”: znaczek czatu „Opisz piny” albo ta sama czynność w menu zapasowym; przy braku opisu w sekcji jest link „Poproś Asystenta”. „Opisz później…” zostaje w sekcji.",
+      "replaced_by": "assistant"
+    },
+    {
+      "type": "action",
+      "name": "part-suggest",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Karta części: ikonę „?” przy kodzie pudełka oraz przyciski „Zapytaj ponownie”, „Zapytaj asystenta o pudełko” i „Czy to nadal dobre pudełko?” zastąpiła kontrolka „Asystent”: znaczek czatu „Dobierz pudełko” albo ta sama czynność w menu zapasowym (to samo pytanie przez API, ten sam dymek z „Przenieś”).",
+      "replaced_by": "assistant"
+    },
+    {
+      "type": "i18n",
+      "name": "review.ask",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Napis przycisku analizy z notatką zastąpił znaczek „Przeanalizuj z notatką” kontrolki „Asystent” (w menu zapasowym „Przeanalizuj z notatką…”).",
+      "replaced_by": "chat.job.review"
+    },
+    {
+      "type": "i18n",
+      "name": "review.again",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Napis „Nowa notatka i ponowna analiza” zastąpił znaczek „Przeanalizuj z notatką” kontrolki „Asystent”.",
+      "replaced_by": "chat.job.review"
+    },
+    {
+      "type": "i18n",
+      "name": "card.rate",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Podpowiedź ikony „Zleć ocenę” zastąpił znaczek „Oceń przydatność” kontrolki „Asystent”.",
+      "replaced_by": "chat.job.rate"
+    },
+    {
+      "type": "i18n",
+      "name": "card.rate_again",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Podpowiedź ikony „Oceń ponownie” przeszła na znaczek „Oceń ponownie” kontrolki „Asystent”.",
+      "replaced_by": "chat.job.rate_again"
+    },
+    {
+      "type": "i18n",
+      "name": "ast.datasheet_one",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Napis „Zleć asystentowi” przy datasheecie zastąpił znaczek „Znajdź datasheet” kontrolki „Asystent” (napis mówi teraz, co asystent zrobi).",
+      "replaced_by": "chat.job.datasheet"
+    },
+    {
+      "type": "i18n",
+      "name": "pins.describe_now",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Napis „Opisz z asystentem” zastąpił znaczek „Opisz piny” kontrolki „Asystent”.",
+      "replaced_by": "chat.job.pins"
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug_ask",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Napis „Zapytaj asystenta o pudełko” zastąpił znaczek „Dobierz pudełko” kontrolki „Asystent”.",
+      "replaced_by": "chat.job.box"
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug_check",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Napis i podpowiedź „Czy to nadal dobre pudełko? Zapytaj asystenta” zastąpił znaczek „Dobierz pudełko” kontrolki „Asystent”.",
+      "replaced_by": "chat.job.box"
+    },
+    {
+      "type": "action",
+      "name": "side-fold",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Karta części: nagłówek sekcji to jeden przycisk zwijania (strzałka, tytuł, ewentualny znacznik stanu) rysowany wspólną funkcją; czynność ta sama. Uchwyt przeciągania i strzałki „Wyżej/Niżej” są tylko w trybie „Ułóż sekcje”."
+    },
+    {
+      "type": "action",
+      "name": "params-fold",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Karta części: nagłówek sekcji to jeden przycisk zwijania (strzałka, tytuł, ewentualny znacznik stanu) rysowany wspólną funkcją; czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "ai-note-fold",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Karta części: nagłówek sekcji to jeden przycisk zwijania (strzałka, tytuł, ewentualny znacznik stanu) rysowany wspólną funkcją; czynność ta sama. Zamiast <details> — zwinięte domyślnie jak dotąd."
+    },
+    {
+      "type": "action",
+      "name": "pins-plan",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta części, sekcja „Piny”: „Opisz później…” jest w menu „⋯ Więcej: piny” (planowanie terminu, działa bez czatu)."
+    },
+    {
+      "type": "action",
+      "name": "unit-add-many",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Karta części: „Dodaj kilka” i „Dodaj sztukę” to jeden przycisk „Dodaj sztuki…”; czynność otwiera to samo okno z liczbą 2."
+    },
+    {
+      "type": "form",
+      "name": "unit-add-many",
+      "status": "usunięta celowo",
+      "proposal": "P3.12",
+      "reason": "Jedno okno „Dodaj sztuki…” (formularz unit-new) ma pole „Ile”, „Skąd”, stan, własne numery i uwagę; jedno żądanie jak dawniej."
+    },
+    {
+      "type": "sheet",
+      "name": "unit-add-many",
+      "status": "usunięta celowo",
+      "proposal": "P3.12",
+      "reason": "Okno „Dodaj kilka” scalone z oknem „Dodaj sztuki…” (unit-new, liczba 2)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.add",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Przycisk w sekcji „W środku” ma teraz napis „Dodaj do środka…” (menu.inside_add)."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.take_out",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Przycisk w wierszu i przy miejscu to „Wyjmij…” (card.place_take_out)."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.add_many",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Scalone z „Dodaj sztukę” w „Dodaj sztuki…” (unit.add_units)."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.add_one",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Scalone z „Dodaj kilka” w „Dodaj sztuki…” (unit.add_units)."
+    },
+    {
+      "type": "i18n",
+      "name": "unit.how_many",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Pole „Ile” w oknie „Dodaj sztuki…” używa unit.how_many_new."
+    },
+    {
+      "type": "i18n",
+      "name": "pins.same_as",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Napis skrócony do „Jak w innej części…”."
+    },
+    {
+      "type": "action",
+      "name": "box-sections-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Pudełka, lista: „Zwiń wszystkie / Rozwiń wszystkie” nad kafelkami usunięte jako dubel „Zwiń wszystko” z dawnego nagłówka drzewa; jedna ikona zależna od stanu woła tę samą funkcję (box-fold-all zwija albo otwiera grupy liter)."
+    },
+    {
+      "type": "action",
+      "name": "box-fold-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Pudełka: jedna ikona nad półką — gdy któraś grupa liter jest otwarta „Zwiń wszystko”, gdy wszystkie zwinięte „Rozwiń wszystko”; scala dawne „Zwiń wszystko” i „Zwiń wszystkie / Rozwiń wszystkie” (po usunięciu drzewa składa i otwiera tylko grupy liter)."
+    },
+    {
+      "type": "action",
+      "name": "box-section",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Pudełka: nagłówek grupy liter to jeden przycisk zwijania rysowany wspólną funkcją secHead(); czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "sort-inbox",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Tryb sortowania: nagłówek „Już w pudełku” to jeden przycisk zwijania rysowany wspólną funkcją secHead(); czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "sort-plan-fold",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Tryb sortowania: nagłówek planu asystenta to jeden przycisk zwijania rysowany wspólną funkcją secHead(); czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "sort-sel-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Tryb sortowania: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); pole z pustym stanem woła tę akcję, z zaznaczeniem — sort-sel-none."
+    },
+    {
+      "type": "action",
+      "name": "sort-sel-none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Tryb sortowania: przycisk „Odznacz” scalony z „Zaznacz widoczne” w jedno pole zaznaczenia głównego; pole z zaznaczeniem woła tę akcję."
+    },
+    {
+      "type": "action",
+      "name": "box-parent-top",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "„Na wierzch” jest wierszem „bez pudełka” we wspólnym oknie „Gdzie położyć?” (choose-place) (opcja none: 'top'); ten sam zapis POST /api/warsztat/boxes/{id}/parent z parent: null, a dymek ma „Cofnij”. Wcześniej (P3.12): pierwszy wiersz starej listy pudełek."
+    },
+    {
+      "type": "action",
+      "name": "thing-box-clear",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Okno wyboru pudełka (rzecz z kolejki Dodaj): „Bez pudełka” jest pierwszym wierszem listy, nie osobnym przyciskiem; ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "thing-slot-type",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Rzecz z kolejki: „Przegródka odzysku…” jest dodatkowym wierszem (extra) we wspólnym oknie „Gdzie położyć?” (choose-place); otwiera to samo okno wpisania przegródki. Wcześniej (P3.12): wiersz starej listy pudełek."
+    },
+    {
+      "type": "action",
+      "name": "box-rename",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Strona pudełka: „Zmień nazwę” to ikona ołówka przy kodzie pudełka (nazwa dla czytnika i podpowiedź zostają); ta sama akcja i to samo okno."
+    },
+    {
+      "type": "action",
+      "name": "label-open-box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Strona pudełka: „Etykieta…” przeszła do menu „⋯ Więcej: pudełko”; czynność i okno te same."
+    },
+    {
+      "type": "action",
+      "name": "box-photo-src",
+      "status": "zmieniona celowo",
+      "proposal": "P4.1",
+      "reason": "Strona pudełka z siatką przegródek: „Zrób zdjęcie pudełka…” jest w menu „⋯ Więcej: pudełko” (P3.11), bez siatki zdjęcie jest dużym polem; w oknie szybkiej edycji tylko duże zdjęcie. Od etapu 4 dotknięcie otwiera wspólne okno wyboru zdjęcia zamiast własnego okna pudełka."
+    },
+    {
+      "type": "action",
+      "name": "box-parent",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Strona pudełka: „Przenieś pudełko…” przeszło do menu „⋯ Więcej: pudełko”; to samo okno wyboru. Od P4.5 otwiera wspólne okno „Gdzie położyć?” (choose-place) z wierszem „Na wierzch”, „Całe pudełko” przy rozwiniętej siatce i „Cofnij” w dymku."
+    },
+    {
+      "type": "action",
+      "name": "box-full",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Strona pudełka: „Pełne pudełko” to pozycja przełącznikowa menu „⋯ Więcej: pudełko” (znacznik gdy włączone) o stałym napisie; zamiast „Oznacz jako pełne” / „Pełne — odznacz”. Ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "box-photo-toggle",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Strona pudełka: chip „Zdjęcie pudełka” ma stały napis i aria-pressed zamiast „Pokaż / Ukryj zdjęcie pudełka”; ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "box-wizard",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Strona pudełka: „Zmień układ…” oraz „Dodaj pudełko” są pozycjami menu „⋯ Więcej: pudełko”; na liście pudełek „Dodaj pudełko” jest cichym przyciskiem w nagłówku. To samo okno kreatora."
+    },
+    {
+      "type": "action",
+      "name": "sort-plan-box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Tryb sortowania: pudełka planu asystenta to chipy-przełączniki zamiast ~60 przycisków; ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "sort-new-box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Tryb sortowania: propozycje nowych pudełek to chipy z plusem zamiast przycisków; ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "find-add-manual",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Szukaj, pusty wynik: „Dodaj „…”” jest jedynym przyciskiem głównym ekranu; ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "pkg-clear",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Szukaj: „{obudowa} ×” to chip filtra (jak na telefonie) zamiast przycisku; ta sama akcja."
+    },
+    {
+      "type": "action",
+      "name": "find-tab",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Szukaj: przycisk „Drzewo” w panelu bocznym usunięty jako dubel zakładki „Kategorie”; tytuł karty „Kategorie ›” prowadzi do tej samej zakładki (find-tab cats)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.find_close",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Okno „Włóż część do …”: przycisk „Zamknij” usunięty jako dubel ×."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.full_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Podpowiedź przycisku „Oznacz jako pełne” zbędna: pozycja menu „Pełne pudełko” ma stały napis, a znaczenie opisuje nota pod nazwą pudełka, gdy jest włączone (boxes.full_note)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.full_off",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Zastąpione stałym napisem „Pełne pudełko” (boxes.full_toggle) i stanem przełącznika."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.full_on",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Zastąpione stałym napisem „Pełne pudełko” (boxes.full_toggle) i stanem przełącznika."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.photo_hide",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Zastąpione stałym napisem „Zdjęcie pudełka” (boxes.photo_toggle) i aria-pressed."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.photo_show",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Zastąpione stałym napisem „Zdjęcie pudełka” (boxes.photo_toggle) i aria-pressed."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.sections_open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Przycisk „Rozwiń wszystkie” scalony z ikoną w nagłówku drzewa (boxes.unfold_all)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.sections_shut",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Przycisk „Zwiń wszystkie” scalony z ikoną w nagłówku drzewa (boxes.fold_all)."
+    },
+    {
+      "type": "i18n",
+      "name": "find.open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Szukaj, „Masz to”: przycisk „Otwórz” usunięty jako dubel — kartę otwiera nazwa części (ze strzałką) i miniatura."
+    },
+    {
+      "type": "i18n",
+      "name": "find.tree_open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Szukaj, panel boczny: przycisk „Drzewo” usunięty jako dubel zakładki „Kategorie”; tytuł karty „Kategorie ›” prowadzi do niej."
+    },
+    {
+      "type": "i18n",
+      "name": "quick.photo_sub",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Okno szybkiej edycji pudełka: wiersz „Zrób zdjęcie” usunięty jako dubel dużego zdjęcia nad listą."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.select_all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "„Zaznacz widoczne” i „Odznacz” w trybie sortowania to jedno pole zaznaczenia głównego (common.select_visible / common.selected_n)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.selected",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Napis „Zaznaczone: n” zastąpiony napisem pola zaznaczenia głównego „Zaznaczono: n” (common.selected_n)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.find_btn",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Włóż część z magazynu” skrócone do „Włóż część…” (otwiera wyszukiwanie)."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Układ przegródek” → „Zmień układ…” (czasownik, otwiera kreator)."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.reset",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Wszystkie ścianki” → „Przywróć ścianki” (czasownik)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxf.pick",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Wybierz pudełko” → „Wybierz pudełko…” (otwiera wybór)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxf.change",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "„Zmień” scalone z „Wybierz pudełko…” — jeden napis dla pola pudełka w każdym formularzu."
+    },
+    {
+      "type": "i18n",
+      "name": "empty.type",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„albo wpisz kilka części” → „Wpisz ręcznie” (ta sama nazwa co na ekranie Dodaj)."
+    },
+    {
+      "type": "i18n",
+      "name": "sort.finish",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Koniec” → „Zakończ” (czasownik)."
+    },
+    {
+      "type": "action",
+      "name": "prop-approve",
+      "status": "zmieniona celowo",
+      "proposal": "P5.8",
+      "reason": "Karta propozycji (P3.11, P5.8): „Zatwierdź” jest przyciskiem głównym, gdy karta nie pokazuje miejsca (brak miejsca albo miejsce nieużywalne z propozycjami zastępczymi). Gdy miejsce jest pokazane, każde zatwierdzenie najpierw zapisuje je tak jak „Włóż tam”, potem zatwierdza; głównym jest „Zatwierdź i włóż” (przegródka) albo „Zatwierdź, włóż i drukuj” (pudełko bez przegródek). W grupie zamówienia z kilkoma pozycjami karta pozycji ma cichy przycisk, bo główny należy do grupy."
+    },
+    {
+      "type": "action",
+      "name": "prop-approve-print",
+      "status": "zmieniona celowo",
+      "proposal": "P5.8",
+      "reason": "Karta propozycji (P3.11, P5.8): „Zatwierdź i drukuj etykietę” jest w menu „⋯ Więcej: propozycja”, gdy karta nie pokazuje miejsca; ze znanym miejscem wariant z etykietą to „Zatwierdź, włóż i drukuj”. Nieudany wydruk nie gubi zatwierdzenia: jeden dymek z przyczyną i przyciskiem „Drukuj etykietę”."
+    },
+    {
+      "type": "action",
+      "name": "prop-measure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta propozycji: „⚡ Zmierz testerem” przeszło do menu „⋯ Więcej: propozycja” (znaczek ⚡ zastąpiła ikona bolt, napis „Zmierz testerem…”); w oknie poprawiania propozycji zostaje cichy przycisk. Ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "prop-reject",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta propozycji: „Odrzuć” przeszło do menu „⋯ Więcej: propozycja” (pod kreską, czerwone, napis „Odrzuć…”); otwiera to samo okno z powodem, które zostaje oknem (docs/usuwanie-hub2.md)."
+    },
+    {
+      "type": "action",
+      "name": "item-loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Karta propozycji: „Bez pudełka” przeszło do menu „⋯ Więcej: miejsce”; ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "line-loose",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Pozycja zamówienia: „Bez pudełka” przeszło do menu „⋯ Więcej: miejsce”; ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "item-loose-undo",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Karta propozycji: napis „Zmień” → „Cofnij” (cofa decyzję „bez pudełka”, nie wybiera pudełka); ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "line-loose-undo",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Pozycja zamówienia: napis „Zmień” → „Cofnij” (cofa decyzję „bez pudełka”); ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "prop-edit",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Karta propozycji: tytuł przestał być przyciskiem (trzecie wejście do tego samego okna); okno otwiera zdjęcie i „Popraw”."
+    },
+    {
+      "type": "action",
+      "name": "order-toggle",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Zamówienia: „Pokaż n pozycji / Zwiń” to nagłówek zwijany rysowany wspólną funkcją secHead(); napis stały, stan mówi strzałka i aria-expanded. Czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "queued-toggle",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Dodaj, „Rozpoznaje asystent”: karta z wewnętrznym napisem „Pokaż / Zwiń” zastąpiona nagłówkiem zwijanym (secHead()); czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "done-toggle",
+      "status": "zmieniona celowo",
+      "proposal": "P3.10",
+      "reason": "Dodaj, „Gotowe dziś”: karta z wewnętrznym napisem „Pokaż / Zwiń” zastąpiona nagłówkiem zwijanym (secHead()); czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "order-delivery",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Zamówienie: „Paczka przyszła” jest przyciskiem głównym grupy; „Jednak w drodze” przeszło do menu „⋯ Więcej: zamówienie” (id i cel w v jako `{id}:in_transit`). To samo żądanie."
+    },
+    {
+      "type": "action",
+      "name": "order-name",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Zamówienie: „Zmień nazwę / Nazwij” to ikona ołówka obok nazwy (aria-label i podpowiedź); to samo okno."
+    },
+    {
+      "type": "action",
+      "name": "item-recognize",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Kolejka: „Rozpoznaj” ma stały napis; stan „zlecone” mówi aria-pressed, nie napis „Zlecone”."
+    },
+    {
+      "type": "action",
+      "name": "prop-tick-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Dodaj, „Do zatwierdzenia”: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "prop-tick-none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Dodaj, „Do zatwierdzenia”: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "q-tick-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Dodaj, „Do dokończenia”: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "q-tick-none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Dodaj, „Do dokończenia”: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "rec-sel-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk, sztuki do odłożenia: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "rec-sel-none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk, sztuki do odłożenia: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "rec-check-sel-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk, sztuki do sprawdzenia: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "rec-check-sel-none",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk, sztuki do sprawdzenia: „Zaznacz widoczne” i „Odznacz” to jedno pole zaznaczenia głównego (selectAll w core.js); puste pole woła akcję „wszystkie”, pole z zaznaczeniem — „żadne”."
+    },
+    {
+      "type": "action",
+      "name": "thing-shot-pcam",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Okno rzeczy i okno poprawiania propozycji: „Aparat tego urządzenia” to wiersz wspólnego okna wyboru zdjęcia (kilka plików naraz); wysyłka ujęć przez kolejkę bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "thing-shot-bench",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Okno rzeczy i okno poprawiania propozycji: „Kamera stołu” to wiersz kamery we wspólnym oknie wyboru zdjęcia (od razu wizjer) oraz „Ze zdjęć stołu”; nie ma osobnego okna „Skąd ujęcie?”."
+    },
+    {
+      "type": "action",
+      "name": "thing-shot-main",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Okno rzeczy: znaczek ★ (przycisk z nieruchomego znaku) to okrągła ikona na dużym zdjęciu, działa na pokazane ujęcie; aria-label i podpowiedź „Ustaw jako zdjęcie główne”. Ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "thing-recognize",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Okno rzeczy: stopka [Usuń rzecz] … [Wstrzymaj] [Rozpoznaj / Zamknij]; „Wstrzymaj — wróci do kolejki” skrócone do „Wstrzymaj” (reszta w podpowiedzi); „Zostaw na później” usunięte jako dubel ×."
+    },
+    {
+      "type": "action",
+      "name": "thing-slot",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Okno rzeczy: „Do pudełka odzysku · pierwsza wolna P1-01” → „Włóż do P1-01”; ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "thing-measure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Okno rzeczy: „⚡ Zmierz testerem” i „Zmień” to jeden cichy przycisk „Zmierz testerem…” / „Zmierz ponownie…” z ikoną bolt; samo okno pomiaru bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "manual-step",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Skróty ilości i ± w ręcznym dodawaniu to wspólna kontrolka ilości (`qty-step`, qty.js) — zmieniają pole w miejscu, bez przerysowania."
+    },
+    {
+      "type": "action",
+      "name": "manual-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Ręczne dodawanie: „Proponowane: …” to chip-skrót; ta sama czynność. Od P4.5 został tylko krzyżyk „Bez pudełka” przy polu; żeton „Proponowane: KOD” zniknął — to pudełko jest wierszem „Proponowane” w oknie miejsca."
+    },
+    {
+      "type": "action",
+      "name": "manual-next",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Ręczne dodawanie, ekran „gotowe”: „Wpisz następną (to samo pudełko)” → „Wpisz następną” (reszta w podpowiedzi), bez ikony."
+    },
+    {
+      "type": "action",
+      "name": "rec-skip",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk: przycisk „Następna” w nagłówku zniknął jako dubel „Pomiń” z karty; na karcie bieżącej sztuki jest jeden „Następna”. Ta sama czynność."
+    },
+    {
+      "type": "action",
+      "name": "rec-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk: powtarzany w każdym wierszu przycisk „Włóż do pudełka” to ikona ze strzałką (aria-label i podpowiedź); dotknięcie wiersza dalej otwiera podgląd części, a nazwa — kartę."
+    },
+    {
+      "type": "action",
+      "name": "rec-ask-one",
+      "status": "zmieniona celowo",
+      "proposal": "P3.13",
+      "reason": "Odzysk, karta bieżącej sztuki: „Zapytaj ponownie” → „Dobierz pudełko” (ten sam napis co zlecenie asystenta na karcie części)."
+    },
+    {
+      "type": "action",
+      "name": "rec-ask-many",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Odzysk: „Zapytaj asystenta o pudełka dla wszystkich / zaznaczonych (n)” → „Dobierz pudełka (n)” (jeden napis), zwykły cichy przycisk."
+    },
+    {
+      "type": "action",
+      "name": "rec-ask-stop",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Odzysk: „Asystent ocenia: 3 z 40 — przerwij” → „Przerwij (3 z 40)”, zwykły cichy przycisk z ikoną ×."
+    },
+    {
+      "type": "action",
+      "name": "rec-many-plan",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Odzysk, pasek zbiorczy: „Włóż wg planu asystenta” jest cichy — jedyny przycisk główny ekranu to „Włóż do …” na karcie bieżącej sztuki."
+    },
+    {
+      "type": "action",
+      "name": "rec-remove-box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Odzysk: „Usuń to pudełko” (ostatnie, puste) to ikona kosza w nagłówku karty pudełka (aria-label i podpowiedź); bez pytania, jak dotąd (pudełko puste, można dodać z powrotem)."
+    },
+    {
+      "type": "action",
+      "name": "rec-choice",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Żetony „Inne propozycje” w Odzysku zniknęły: wszystkie propozycje serwera są wierszami „Proponowane” okna miejsca (kolejno: tu już leży, asystent, nowe pudełko, pudełka tej samej kategorii), otwieranego „Inne…”."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.change",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Dubel „Wybierz pudełko…” (add.box.other): ta sama czynność miała dwa napisy; „Zmień” nie jest już używane (cofanie decyzji „bez pudełka” to „Cofnij”)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.hide",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Nagłówki zwijane (secHead) mają stały napis, stan mówi strzałka; „Zwiń” nie jest już używane."
+    },
+    {
+      "type": "i18n",
+      "name": "add.show",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Nagłówki zwijane (secHead) mają stały napis, stan mówi strzałka; „Pokaż” nie jest już używane."
+    },
+    {
+      "type": "i18n",
+      "name": "add.queue.asked_btn",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Rozpoznaj” ma stały napis i aria-pressed; „Zlecone” nie jest już napisem przycisku."
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug_again",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Odzysk: „Zapytaj ponownie” zastąpiło „Dobierz pudełko” (chat.job.box)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.skip",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Odzysk: przyciski „Pomiń” i „Następna” scalone w jedno „Następna” (rec.next_one) na karcie."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.later",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Okno rzeczy: „Zostaw na później” usunięte jako dubel × w rogu okna."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.shot_bench",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Okno rzeczy: „Kamera stołu” to wiersz okna „Skąd ujęcie?” (boxes.photo_bench), nie przycisk."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.shot_file",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Okno rzeczy: „Z pliku” to wiersz okna „Skąd ujęcie?” (boxes.photo_file), nie przycisk."
+    },
+    {
+      "type": "i18n",
+      "name": "add.places.btn",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Zaproponuj miejsca jeszcze raz” → „Dobierz miejsca” (spójne z „Dobierz pudełko”; „jeszcze raz” w podpowiedzi)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.reject",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Odrzuć” → „Odrzuć…” (otwiera okno z powodem)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.reject_sel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Odrzuć zaznaczone (n)” → „Odrzuć zaznaczone (n)…” (otwiera okno z powodem)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.history",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Historia ›” → „Pokaż historię” (czasownik; rozwija starsze)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.measure",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Zmierz testerem” → „Zmierz testerem…” (otwiera okno pomiaru), bez znaczka ⚡."
+    },
+    {
+      "type": "i18n",
+      "name": "add.measured",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Zmierz ponownie” → „Zmierz ponownie…” (otwiera okno pomiaru), bez znaczka ⚡."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.meas_btn",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Zmierz testerem” → „Zmierz testerem…” (otwiera okno pomiaru), bez znaczka ⚡."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.shot_add",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Dodaj ujęcie” → „Dodaj ujęcie…” (otwiera wybór źródła)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.slot",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Do pudełka odzysku · pierwsza wolna P1-01” → „Włóż do P1-01” (8 słów → 3)."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.hold",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Wstrzymaj — wróci do kolejki” → „Wstrzymaj”; opis w podpowiedzi (thing.hold_tip)."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.add_next",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Wpisz następną (to samo pudełko)” → „Wpisz następną”; „to samo pudełko” w podpowiedzi."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.ask_all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Zapytaj asystenta o pudełka dla wszystkich (n)” → „Dobierz pudełka (n)”."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.ask_sel",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Zapytaj asystenta o pudełka dla zaznaczonych (n)” → „Dobierz pudełka (n)”."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.ask_running",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Asystent ocenia: 3 z 40 — przerwij” → „Przerwij (3 z 40)”."
+    },
+    {
+      "type": "i18n",
+      "name": "inside.out_box",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Do pudełka…” → „Włóż do pudełka…” (jak na karcie części)."
+    },
+    {
+      "type": "sheet",
+      "name": "proj-more",
+      "status": "usunięta celowo",
+      "proposal": "P3.11",
+      "reason": "Okno „Więcej działań projektu” zastąpiło standardowe menu „⋯ Więcej: projekt” przy przycisku „Zbieram części”; wszystkie jego czynności są w menu."
+    },
+    {
+      "type": "action",
+      "name": "proj-more",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Przycisk „⋯” strony projektu otwiera teraz menu zamiast okna; stara nazwa czynności zostaje jako zapis, który otwiera to samo menu."
+    },
+    {
+      "type": "action",
+      "name": "proj-recheck",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "„Sprawdź z magazynem” przeszło z okna „Więcej działań projektu” do menu „⋯ Więcej: projekt”; czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "pw-draft",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "„Rozpisz z asystentem” (dawniej „Poproś asystenta o rozpisanie”) przeszło z okna do menu „⋯ Więcej: projekt”; zleca to samo żądanie."
+    },
+    {
+      "type": "action",
+      "name": "pb-reset",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "„Przywróć układ bloków” stoi w menu „⋯ Więcej: projekt” (tylko w widoku Tablica), nie w oknie; czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "proj-delete",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "„Usuń projekt…” wyszło z okna edycji do menu „⋯ Więcej: projekt” (ostatnie, czerwone, pod kreską); otwiera to samo okno z przepisaniem nazwy."
+    },
+    {
+      "type": "action",
+      "name": "pb-fold",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Nagłówek bloku projektu to jeden przycisk zwijania (wzór nagłówka sekcji z karty części); czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "ai-base",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Przycisk „Pokaż/Ukryj” instrukcji bazowych zniknął: rozwija się sam nagłówek karty „Instrukcje bazowe”; czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "mod-old",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Przycisk „Moduły bez stanowiska (stary sposób)” stał się rozwijanym nagłówkiem „Stary sposób: adres i klucz”; czynność ta sama."
+    },
+    {
+      "type": "action",
+      "name": "price-off",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "„Nie używaj” i „Używaj” to jeden przełącznik „Używaj”; wciśnięty wywołuje to samo żądanie co dawne „Nie używaj”."
+    },
+    {
+      "type": "action",
+      "name": "price-on",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "„Nie używaj” i „Używaj” to jeden przełącznik „Używaj”; niewciśnięty wywołuje to samo żądanie co dawne „Używaj”."
+    },
+    {
+      "type": "action",
+      "name": "welcome-next",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Przycisk „Pomiń” w nagłówku powitania był drugim „Dalej” i zniknął; „Dalej” zostało jedno, główne."
+    },
+    {
+      "type": "action",
+      "name": "inv-undo",
+      "status": "usunięta celowo",
+      "proposal": "P3.12",
+      "reason": "Wiersz „Cofnij” w kartach kategorii i działów zastąpił dymek „Zapisano” z przyciskiem „Cofnij” (ta sama partia w Historii)."
+    },
+    {
+      "type": "action",
+      "name": "cam-markboard",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Zdjęcie w kamerze: „Płytka do odzysku” przeszło do menu „⋯ Więcej: zdjęcie”; otwiera to samo okno."
+    },
+    {
+      "type": "action",
+      "name": "cam-send-extra",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "Zdjęcie w kamerze: „Ujęcie do #n” przeszło do menu „⋯ Więcej: zdjęcie”; wysyła to samo żądanie."
+    },
+    {
+      "type": "action",
+      "name": "hist-undo",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "W Historii „Cofnij” w każdym wierszu to cicha ikona ze strzałką; czytnik ekranu słyszy „Cofnij zmianę z {data}”; żądanie to samo."
+    },
+    {
+      "type": "action",
+      "name": "hist-all",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "W Historii części dawny przycisk „Wszystkie części” i znaczek „Tylko #id” to jeden przycisk: znaczek z „×”."
+    },
+    {
+      "type": "action",
+      "name": "cover-set",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Projekt: „Użyj jako okładki” przy rysunku płytki to ikona na rysunku; to samo okno okładki ma „Użyj rysunku jako okładki”."
+    },
+    {
+      "type": "action",
+      "name": "pw-photo-remove",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "Zdjęcie w projekcie: ikona „Usuń z projektu” ma teraz kosz zamiast krzyżyka (zdjęcie zostaje w kamerze); nadal wymaga drugiego stuknięcia."
+    },
+    {
+      "type": "action",
+      "name": "pw-rupload",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Blok „Pliki” z repozytorium ma jeden przycisk „Wgraj plik” w nagłówku (jak bez repozytorium), nie drugi na dole."
+    },
+    {
+      "type": "i18n",
+      "name": "bench.old_hide",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Napis „Ukryj stary sposób” nie jest używany: nagłówek rozwija się stałym napisem, stan mówi aria-expanded."
+    },
+    {
+      "type": "i18n",
+      "name": "hist.newest_first",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Przełącznik porządku w Historii ma stały napis „Najstarsze najpierw”, stan mówi aria-pressed."
+    },
+    {
+      "type": "i18n",
+      "name": "set.ai.hide",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Napis „Ukryj” instrukcji bazowych nie jest używany: rozwijany nagłówek ma stały napis."
+    },
+    {
+      "type": "i18n",
+      "name": "set.ai.show",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "Napis „Pokaż” instrukcji bazowych nie jest używany: rozwijany nagłówek ma stały napis."
+    },
+    {
+      "type": "i18n",
+      "name": "set.inv.undo_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Zdanie nad wierszem „Cofnij” w ustawieniach magazynu nie jest już potrzebne: „Cofnij” jest w dymku."
+    },
+    {
+      "type": "i18n",
+      "name": "set.prices.off",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Napis „Nie używaj” nie jest używany: jeden przełącznik „Używaj”."
+    },
+    {
+      "type": "i18n",
+      "name": "set.sup.disable",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Napis „Wyłącz” dostawcy i modułu nie jest używany: przełącznik „Włączony” z aria-pressed."
+    },
+    {
+      "type": "i18n",
+      "name": "set.sup.enable",
+      "status": "zmieniona celowo",
+      "proposal": "P3.12",
+      "reason": "Napis „Włącz” dostawcy i modułu nie jest używany: przełącznik „Włączony” z aria-pressed."
+    },
+    {
+      "type": "i18n",
+      "name": "proj.unlink",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Odepnij — dopasuj znowu po nazwie” → „Odepnij część”: napis ma być czasownikiem i rzeczą, reszta zdania poszła do podpowiedzi."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.to_add",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Do Dodaj (asystent rozpozna)” → „Do Dodaj”; dopisek jest w podpowiedzi przycisku."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.copy",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„kopiuj” → „Kopiuj”: przycisk w pasku stanu kamery pisany wielką literą jak inne."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„otwórz” → „Otwórz”: przycisk w pasku stanu kamery pisany wielką literą jak inne."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.preset_save",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„zapisz bieżące” → „Zapisz bieżące” (ikona plusa zamiast znaku „+” w napisie)."
+    },
+    {
+      "type": "i18n",
+      "name": "cam.send_add",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„wyślij do Dodaj” → „Wyślij do Dodaj”: przycisk w pasku stanu kamery pisany wielką literą."
+    },
+    {
+      "type": "i18n",
+      "name": "bench.old_show",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Moduły bez stanowiska (stary sposób: adres i klucz)” → „Stary sposób: adres i klucz”: krótszy nagłówek rozwijany."
+    },
+    {
+      "type": "i18n",
+      "name": "tst.reload",
+      "status": "zmieniona celowo",
+      "proposal": "P3.15",
+      "reason": "„Wczytaj bibliotekę układów od nowa” → „Wczytaj bibliotekę”."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.draft",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Poproś asystenta o rozpisanie” → „Rozpisz z asystentem”: pozycja menu „⋯ Więcej: projekt”."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.move",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Przenieś pliki do repozytorium ({n})” → „Przenieś pliki ({n})”: napis przycisku ma 2–3 słowa."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.gh_test",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Sprawdź” → „Sprawdź połączenie”: ta sama nazwa co przy dostawcach."
+    },
+    {
+      "type": "i18n",
+      "name": "pw.mark_ordered",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Oznacz płytkę jako zamówioną” → „Oznacz jako zamówioną”: 3 słowa."
+    },
+    {
+      "type": "i18n",
+      "name": "pick.open",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Zbieram” → „Zbieram części”: przycisk główny strony projektu ma być czasownikiem z rzeczą."
+    },
+    {
+      "type": "i18n",
+      "name": "proj.more",
+      "status": "zmieniona celowo",
+      "proposal": "P3.11",
+      "reason": "„Więcej działań projektu” → „Więcej: projekt”: nazwa menu „⋯” jak na karcie części."
+    },
+    {
+      "type": "i18n",
+      "name": "notfound.back",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Wróć do szukania części” → „Szukaj części”: nazwa jak w menu „Szukaj części”."
+    },
+    {
+      "type": "i18n",
+      "name": "pb.reset",
+      "status": "zmieniona celowo",
+      "proposal": "P3.14",
+      "reason": "„Przywróć domyślny układ bloków” → „Przywróć układ bloków”: pozycja menu „⋯ Więcej: projekt”."
+    },
+    {
+      "type": "sheet",
+      "name": "part-photo-src",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Okno „Skąd zdjęcie części?” zastąpiło wspólne okno wyboru zdjęcia (choose-photo) z tym samym nagłówkiem: te same źródła plus osobny wiersz dla każdej kamery stołu i „Ze zdjęć stołu”; zapis zdjęcia bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "part-photo-bench",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "„Kamera stołu” przy zdjęciu części to teraz wiersz kamery we wspólnym oknie wyboru zdjęcia; wizjer otwiera się od razu, bez osobnego okna wyboru kamery."
+    },
+    {
+      "type": "action",
+      "name": "part-photo-device",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "„Aparat tego urządzenia” przy zdjęciu części to teraz wiersz wspólnego okna wyboru zdjęcia; zdjęcie idzie tym samym zapisem co wcześniej."
+    },
+    {
+      "type": "sheet",
+      "name": "box-photo-src",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Okno „Skąd zdjęcie pudełka?” zastąpiło wspólne okno wyboru zdjęcia (choose-photo): te same źródła plus osobny wiersz dla każdej kamery stołu i „Ze zdjęć stołu”; zapis zdjęcia pudełka bez zmian, a otwarte z okna szybkiej edycji pudełka wraca do niego."
+    },
+    {
+      "type": "sheet",
+      "name": "line-photo-src",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Okno „Zdjęcie pozycji zamówienia” zastąpiło wspólne okno wyboru zdjęcia (choose-photo): te same źródła plus kamery stołu i „Ze zdjęć stołu”; zapis zdjęcia pozycji bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "box-photo-bench",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "„Kamera stołu” przy zdjęciu pudełka to teraz wiersz kamery we wspólnym oknie wyboru zdjęcia; wizjer otwiera się od razu, bez osobnego okna wyboru kamery."
+    },
+    {
+      "type": "action",
+      "name": "box-photo-device",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "„Aparat tego urządzenia” przy zdjęciu pudełka to teraz wiersz wspólnego okna wyboru zdjęcia; zdjęcie idzie tym samym zapisem co wcześniej."
+    },
+    {
+      "type": "action",
+      "name": "line-photo-bench",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "„Kamera stołu” przy zdjęciu pozycji zamówienia to teraz wiersz kamery we wspólnym oknie wyboru zdjęcia; wizjer otwiera się od razu."
+    },
+    {
+      "type": "action",
+      "name": "line-photo-device",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "„Aparat tego urządzenia” przy zdjęciu pozycji zamówienia to teraz wiersz wspólnego okna wyboru zdjęcia; zdjęcie idzie tym samym zapisem co wcześniej."
+    },
+    {
+      "type": "action",
+      "name": "line-photo-src",
+      "status": "zmieniona celowo",
+      "proposal": "P4.1",
+      "reason": "Zdjęcie pozycji zamówienia: dotknięcie otwiera wspólne okno wyboru zdjęcia (kamery stołu, „Ze zdjęć stołu”, aparat, plik) zamiast własnego okna; zapis bez zmian."
+    },
+    {
+      "type": "sheet",
+      "name": "vf-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P4.1",
+      "reason": "Okno wyboru kamery stołu otwiera się już tylko z przycisku „Zdjęcie” ekranu Dodaj; pudełko, część, pozycja zamówienia i rzecz wybierają kamerę wierszem wspólnego okna wyboru zdjęcia i od razu dostają wizjer."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.photo_camera",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Ręczne dodawanie: dwa przyciski „Zrób zdjęcie” i „Z plików” zastąpił jeden cichy „Dodaj zdjęcie…”, który otwiera wspólne okno wyboru zdjęcia (kamera stołu, zdjęcia stołu, aparat, plik; kilka naraz)."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.photo_files",
+      "status": "usunięta celowo",
+      "proposal": "P4.1",
+      "reason": "Ręczne dodawanie: dwa przyciski „Zrób zdjęcie” i „Z plików” zastąpił jeden cichy „Dodaj zdjęcie…”, który otwiera wspólne okno wyboru zdjęcia."
+    },
+    {
+      "type": "action",
+      "name": "pw-photo-add",
+      "status": "zmieniona celowo",
+      "proposal": "P4.2",
+      "reason": "Projekt, zdjęcia: „Dodaj zdjęcie z kamery” otwiera najpierw okno „Zdjęcia stołu” (siatka miniatur, szukanie po numerze), a dopiero potem „Do projektu” z wybranym numerem zamiast ręcznego wpisywania „Z14”."
+    },
+    {
+      "type": "sheet",
+      "name": "pw-photo-to",
+      "status": "zmieniona celowo",
+      "proposal": "P4.2",
+      "reason": "Okno „Dodaj zdjęcie” do projektu dostaje numer zdjęcia z listy zdjęć stołu, więc pole „Z14” nie jest już w nim potrzebne (numer wpisuje się w polu szukania okna zdjęć stołu)."
+    },
+    {
+      "type": "sheet",
+      "name": "box-find",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Strona pudełka: okno „Włóż część do pudełka” zastąpiło wspólne okno „Wskaż część” (choose-part) z tym samym nagłówkiem i napisem „Włóż do {kod}”; część, która już tam leży, to wyszarzony wiersz „już tu leży”; jedna wspólna funkcja szukania."
+    },
+    {
+      "type": "sheet",
+      "name": "merge-part",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Karta części, „Ta sama część”: krok 1 to wspólne okno „Wskaż część” (choose-part); puste pole dalej pokazuje podobne części, a „Wstecz” z potwierdzenia wraca do okna z zachowanym tekstem."
+    },
+    {
+      "type": "sheet",
+      "name": "inside-into",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Karta części, „Zamontuj w…”: wspólne okno „Wskaż część” (choose-part) zamiast osobnego okna z własnym polem szukania; zapis bez zmian."
+    },
+    {
+      "type": "sheet",
+      "name": "pl-link",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Pozycja projektu, „Wskaż część”: wspólne okno „Wskaż część” (choose-part); puste pole pokazuje dostępne części i kandydatów (do ośmiu, reszta po zawężeniu), „Odepnij część” stoi nad listą."
+    },
+    {
+      "type": "action",
+      "name": "box-put",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Włożenie części do pudełka to dotknięcie wiersza wspólnego okna „Wskaż część”; zapis i „Cofnij” bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "merge-pick",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Wybór części do scalenia to dotknięcie wiersza wspólnego okna „Wskaż część”; otwiera to samo potwierdzenie."
+    },
+    {
+      "type": "action",
+      "name": "inside-pick",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Wybór części do włożenia w rzecz to dotknięcie wiersza wspólnego wyszukiwania (osadzonego w oknie „Zawartość”); dalej ten sam krok „ile sztuk” albo od razu zapis."
+    },
+    {
+      "type": "action",
+      "name": "inside-into-pick",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Wybór rzeczy, w której część ma być zamontowana, to dotknięcie wiersza wspólnego okna „Wskaż część”."
+    },
+    {
+      "type": "action",
+      "name": "pl-link-to",
+      "status": "usunięta celowo",
+      "proposal": "P4.3",
+      "reason": "Powiązanie linii projektu z częścią (i odłączenie) to dotknięcie wiersza wspólnego okna „Wskaż część” albo „Odepnij część”; to samo żądanie zapisu."
+    },
+    {
+      "type": "action",
+      "name": "box-find-open",
+      "status": "zmieniona celowo",
+      "proposal": "P4.3",
+      "reason": "Otwiera wspólne okno „Wskaż część” zamiast osobnego okna pudełka."
+    },
+    {
+      "type": "action",
+      "name": "pl-link",
+      "status": "zmieniona celowo",
+      "proposal": "P4.3",
+      "reason": "Otwiera wspólne okno „Wskaż część” zamiast osobnego okna z filtrem po całej liście."
+    },
+    {
+      "type": "action",
+      "name": "inside-add",
+      "status": "zmieniona celowo",
+      "proposal": "P4.3",
+      "reason": "Okno „Zawartość” zostaje (ma też formularz linii tekstu), ale część wyszukuje się wspólnym wyszukiwaniem osadzonym w nim."
+    },
+    {
+      "type": "sheet",
+      "name": "part-cat",
+      "status": "usunięta celowo",
+      "proposal": "P4.4",
+      "reason": "Karta części: okno z listą kategorii zastąpiło wspólne okno „Kategoria” (choose-cat) z polem szukania, żetonami działów, liczbą części przy kategorii i „Nowa kategoria…”; dotknięcie wiersza zapisuje jak dotąd."
+    },
+    {
+      "type": "action",
+      "name": "cat-set",
+      "status": "usunięta celowo",
+      "proposal": "P4.4",
+      "reason": "Zmiana kategorii na karcie to dotknięcie wiersza wspólnego okna „Kategoria”; to samo żądanie zapisu, ten sam krok „zapytaj o pudełko”, a dymek ma teraz „Cofnij”."
+    },
+    {
+      "type": "action",
+      "name": "card-cat-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P4.4",
+      "reason": "Przycisk kategorii na karcie otwiera wspólne okno „Kategoria” zamiast osobnego okna z listą."
+    },
+    {
+      "type": "form",
+      "name": "fields",
+      "status": "zmieniona celowo",
+      "proposal": "P4.4",
+      "reason": "„Edytuj pola”: lista rozwijana kategorii zastąpiona polem z nazwą i cichym „Zmień”, które otwiera wspólne okno „Kategoria”; wpisane wartości formularza przeżywają wybór, a formularz wysyła to samo co dotąd."
+    },
+    {
+      "type": "form",
+      "name": "prop-edit",
+      "status": "zmieniona celowo",
+      "proposal": "P4.4",
+      "reason": "Edycja propozycji: lista kategorii i osobne pole „Inna kategoria” zastąpione jednym polem z cichym „Zmień”, które otwiera wspólne okno „Kategoria” (z wierszem „Proponowana” od asystenta i „Nowa kategoria…”, która zakłada kategorię od razu); do `category` trafia ten sam napis „Dział → Nazwa”."
+    },
+    {
+      "type": "form",
+      "name": "inside-promote",
+      "status": "zmieniona celowo",
+      "proposal": "P4.4",
+      "reason": "„Dodaj kartę” w zawartości rzeczy: lista rozwijana kategorii zastąpiona polem z cichym „Zmień” (wspólne okno „Kategoria”, domyślnie kategoria rzeczy); bez kategorii formularz odmawia wysłania i mówi dlaczego."
+    },
+    {
+      "type": "i18n",
+      "name": "add.category_other",
+      "status": "usunięta celowo",
+      "proposal": "P4.4",
+      "reason": "Osobne pole „Inna kategoria” zniknęło: nową kategorię zakłada się przyciskiem „Nowa kategoria…” we wspólnym oknie „Kategoria”."
+    },
+    {
+      "type": "i18n",
+      "name": "add.category_other_ph",
+      "status": "usunięta celowo",
+      "proposal": "P4.4",
+      "reason": "Podpowiedź osobnego pola „Inna kategoria”, którego już nie ma (patrz add.category_other)."
+    },
+    {
+      "type": "sheet",
+      "name": "box-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Okno listy pudełek zastąpiło jedno wspólne okno „Gdzie położyć?” (choose-place): wiersze „Proponowane” (kolejno: tu już leży, wybrane, jak ostatnio, asystent, nowe pudełko), szukanie z cichym „Dodaj pudełko”, wiersz „bez pudełka”, „Ostatnio używane” i „Wszystkie pudełka”; pudełko z przegródkami rozwija siatkę w tym samym oknie.",
+      "replaced_by": "choose-place"
+    },
+    {
+      "type": "sheet",
+      "name": "cell-pick",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Osobne okno „Do której przegródki?” zniknęło: siatka przegródek rozwija się pod wierszem pudełka we wspólnym oknie „Gdzie położyć?” (choose-place) (pierwsza wolna obwiedziona, ciche „Zmień układ…” i — gdzie trzeba — „Całe pudełko”). Odstępstwo od ADR-038 pkt 10, do nowego ADR."
+    },
+    {
+      "type": "action",
+      "name": "cell-pick",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Wybór przegródki to dotknięcie komórki rozwiniętej siatki we wspólnym oknie „Gdzie położyć?” (choose-place); ten sam zapis co dotąd."
+    },
+    {
+      "type": "action",
+      "name": "pick-box",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Wybór pudełka to dotknięcie wiersza we wspólnym oknie „Gdzie położyć?” (choose-place): pudełko bez przegródek (albo pojemnik na torebki) wybiera od razu, z przegródkami rozwija siatkę; ten sam zapis co dotąd."
+    },
+    {
+      "type": "action",
+      "name": "put-suggested",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Karta części: „Włóż do KOD” z propozycji asystenta woła teraz put-box z numerem pudełka — okno miejsca z rozwiniętą siatką tego pudełka, a pudełko bez przegródek od razu wkłada (ten sam zapis)."
+    },
+    {
+      "type": "action",
+      "name": "part-move-suggested",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Dymek odpowiedzi asystenta: „Przenieś” woła teraz move-box („skąd:dokąd”) — okno miejsca z rozwiniętym proponowanym pudełkiem albo od razu przeniesienie (ten sam zapis)."
+    },
+    {
+      "type": "action",
+      "name": "pick-new-box",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "„Dodaj pudełko” we wspólnym oknie „Gdzie położyć?” (choose-place) otwiera kreator (then.back wraca do okna); po zapisie okno wraca z rozwiniętą siatką nowego pudełka albo od razu je wybiera."
+    },
+    {
+      "type": "action",
+      "name": "box-new",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Nowe pudełko powstaje wyłącznie w kreatorze: przycisk „Dodaj przegródkę/tackę” na stronie pudełka woła box-wizard z rodzicem; zakładanie po samej nazwie zniknęło (zmienia ADR-027)."
+    },
+    {
+      "type": "action",
+      "name": "wiz-choose",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Krok „gdzie w nowym pudełku” kreatora był w hub2 nieosiągalny; przegródkę wskazuje się w oknie miejsca, do którego kreator wraca (zmienia ADR-037 pkt 5)."
+    },
+    {
+      "type": "action",
+      "name": "box-wizard-rec",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Kreator dla Odzysku z krokiem „gdzie” był nieosiągalny; nowe pudełko z okna miejsca idzie zwykłym kreatorem z powrotem do okna."
+    },
+    {
+      "type": "action",
+      "name": "put-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place) (na górze miejsca, gdzie część już leży, i propozycja asystenta); z numerem pudełka — to pudełko rozwinięte albo od razu włożone. Zapis bez zmian, „Cofnij” w dymku."
+    },
+    {
+      "type": "action",
+      "name": "sort-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place) jako pole ekranu sortowania (bieżące pudełko to wiersz „wybrane”); jedno dotknięcie wybiera pudełko, także z przegródkami — przegródkę wskazuje się potem przy części (sort-cell)."
+    },
+    {
+      "type": "action",
+      "name": "sort-replan",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place) (wskazówka, bez „Cofnij” — poprzednich propozycji nie da się przywrócić jednym wywołaniem); zapis POST /api/hub/placements bez zmian."
+    },
+    {
+      "type": "action",
+      "name": "prop-assign",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "„Przypisz pudełko” po zatwierdzeniu otwiera wspólne okno „Gdzie położyć?” (choose-place); zapis bez zmian, dymek ma „Cofnij”."
+    },
+    {
+      "type": "action",
+      "name": "item-box-other",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "„Wybierz pudełko…” na karcie rzeczy to teraz „Inne…” wspólna karta miejsca (placeSummary: wiersz jak „Proponowane” w oknie miejsca, ciche „Tu” i „Inne…”) — ta sama w „Do dodania” i w Odzysku; otwiera okno „Gdzie położyć?” z tymi samymi propozycjami, zapis POST …/location i pytanie o pudełko dla torebki bez zmian, dymek ma „Cofnij” (przywraca poprzednią wskazówkę).",
+      "replaced_by": "ch-inline-other"
+    },
+    {
+      "type": "action",
+      "name": "prop-line-other",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "„Wybierz pudełko…” na linii zamówienia to „Inne…” — wspólna karta miejsca (placeSummary: wiersz jak „Proponowane” w oknie miejsca, ciche „Tu” i „Inne…”) — ta sama w „Do dodania” i w Odzysku; zapis PATCH /api/proposals/{id} bez zmian, dymek ma „Cofnij”.",
+      "replaced_by": "ch-inline-other"
+    },
+    {
+      "type": "action",
+      "name": "prop-edit-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Pole „Gdzie” w edycji propozycji otwiera wspólne okno „Gdzie położyć?” (choose-place) jako pole formularza (wiersze: wybrane, jak ostatnio, pudełko asystenta albo „Nowe pudełko”); wpisane wartości formularza wracają po wyborze i po Escape."
+    },
+    {
+      "type": "action",
+      "name": "manual-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Pole pudełka w ręcznym dodawaniu otwiera wspólne okno „Gdzie położyć?” (choose-place); pudełko, w którym leży najwięcej części tej kategorii, jest wierszem „Proponowane”."
+    },
+    {
+      "type": "action",
+      "name": "series-pick",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place) jako pole ekranu serii (bieżące pudełko to wiersz „wybrane”)."
+    },
+    {
+      "type": "action",
+      "name": "thing-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place) (wskazówka z „Cofnij”): „Bez pudełka”, pierwsza wolna przegródka odzysku i „Przegródka odzysku…” to wiersze okna."
+    },
+    {
+      "type": "action",
+      "name": "rec-other",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "„Wybierz pudełko…” w Odzysku to „Inne…” — wspólna karta miejsca (placeSummary: wiersz jak „Proponowane” w oknie miejsca, ciche „Tu” i „Inne…”) — ta sama w „Do dodania” i w Odzysku; wybór zostaje wskazówką na stronie („Cofnij” przywraca poprzedni), zapis robi dopiero „Włóż do …”.",
+      "replaced_by": "ch-inline-other"
+    },
+    {
+      "type": "action",
+      "name": "rec-many-box",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place); zapis POST /api/recovery/place-many bez zmian, dymek ma „Cofnij” (jedna operacja historii)."
+    },
+    {
+      "type": "action",
+      "name": "rec-place",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Główny przycisk karty Odzysku odkłada do miejsca wybranego na karcie miejsca albo do pierwszej propozycji; pudełko z przegródkami bez wskazanej — wspólne okno z rozwiniętą siatką; „nowe pudełko” — kreator. Zapis bez zmian (bez new_name), dymek „Odłożone” ma „Cofnij”."
+    },
+    {
+      "type": "action",
+      "name": "place-other",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Okno „Włóż do pudełka” sztuki z odzysku w „Do dodania” zniknęło, więc i jego „Wybierz pudełko…”: place-open otwiera od razu wspólne okno miejsca z propozycjami serwera."
+    },
+    {
+      "type": "sheet",
+      "name": "box-name",
+      "status": "zmieniona celowo",
+      "proposal": "P4.6",
+      "reason": "Okno służy już tylko do zmiany nazwy pudełka; nowe pudełko powstaje wyłącznie w kreatorze."
+    },
+    {
+      "type": "form",
+      "name": "box-name",
+      "status": "zmieniona celowo",
+      "proposal": "P4.6",
+      "reason": "Formularz tylko zmienia nazwę (POST …/boxes/{id}/name); zakładania pudełka po samej nazwie (POST /api/warsztat/boxes) już nie wysyła."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.created",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Dymek po założeniu pudełka z samą nazwą — tej drogi już nie ma (P4.6); kreator mówi „Zapisano”."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.new_code",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Kod na etykietę pokazywało okno zakładania pudełka po nazwie, którego już nie ma (P4.6); kreator podpowiada kody sam."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.choose_title",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Krok „gdzie w nowym pudełku” kreatora zniknął (P4.6) — przegródkę wskazuje się w oknie miejsca."
+    },
+    {
+      "type": "i18n",
+      "name": "wiz.choose_hint",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Podpowiedź kroku „gdzie w nowym pudełku” kreatora, którego już nie ma (P4.6)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxf.suggested",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Żeton „Proponowane: KOD” pod polem pudełka w ręcznym dodawaniu zniknął; to pudełko jest wierszem „Proponowane” w oknie miejsca."
+    },
+    {
+      "type": "action",
+      "name": "rec-cell",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Dotknięcie przegródki w małym pudełku to wspólna czynność karty miejsca (ch-inline-pick), w Odzysku i w „Do dodania” tak samo: wybór z plakietką „wybrane” i „Cofnij” w dymku.",
+      "replaced_by": "ch-inline-pick"
+    },
+    {
+      "type": "action",
+      "name": "place-to",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Wiersze okna „Włóż do pudełka” sztuki z odzysku są teraz wierszami „Proponowane” wspólnego okna miejsca (destinations serwera jako suggest); zapis POST /api/recovery/lots/{id}/place bez zmian, z „Cofnij”."
+    },
+    {
+      "type": "action",
+      "name": "place-open",
+      "status": "zmieniona celowo",
+      "proposal": "P4.5",
+      "reason": "Otwiera wspólne okno „Gdzie położyć?” (choose-place) z propozycjami serwera dla sztuki z odzysku zamiast osobnego okna add-place; „nowe pudełko” idzie przez kreator. Zapis bez zmian, dymek ma „Cofnij”."
+    },
+    {
+      "type": "sheet",
+      "name": "add-place",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Osobne okno „Włóż do pudełka · P1-01” zniknęło: propozycje serwera są wierszami „Proponowane” wspólnego okna miejsca (place-open)."
+    },
+    {
+      "type": "form",
+      "name": "add-place-new",
+      "status": "usunięta celowo",
+      "proposal": "P4.6",
+      "reason": "Formularz zakładania pudełka po samej nazwie (new_name) zniknął: propozycja „nowe pudełko NAZWA” otwiera kreator z tą nazwą (zmienia ADR-027)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.known_badge",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Plakietka „Już to masz” — karta miejsca używa plakietki okna „Tu już leży” (choose.place.known), tej samej w Odzysku i w „Do dodania”."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.new",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Dopisek „(nowe)” przy nazwie pudełka — propozycja nowego pudełka to wiersz „Dodaj pudełko” z nazwą, jak w oknie miejsca."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.suggest",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Zdanie „Asystent proponuje pudełko …” linii zamówienia — linia ma wspólną kartę miejsca z plakietką „Propozycja asystenta”."
+    },
+    {
+      "type": "i18n",
+      "name": "add.box.suggest_new",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Zdanie „Asystent proponuje pudełko … (nowe)” — propozycja nowego pudełka to wiersz „Dodaj pudełko” z nazwą na wspólnej karcie miejsca."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.card",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Link do karty części z okna add-place, którego już nie ma (P4.5)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.category",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Kategoria w oknie add-place, którego już nie ma (P4.5)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.looking",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "„Szukam pudełek…” okna add-place, którego już nie ma; propozycje pobiera place-open przed otwarciem okna miejsca."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.new",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Etykieta formularza nowego pudełka z okna add-place — nowe pudełko tylko w kreatorze (P4.6)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.place.where",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Nagłówek „Dokąd?” okna add-place — wiersze są teraz „Proponowane” we wspólnym oknie miejsca."
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Nagłówek „Asystent proponuje” bloku propozycji na karcie części — blok to wspólna karta miejsca z plakietką „Propozycja asystenta”."
+    },
+    {
+      "type": "i18n",
+      "name": "card.sug_put",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "„Włóż do KOD” propozycji na karcie części to „Tu” wspólnej karty miejsca."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.alts",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "Napis „Inne propozycje:” — żetony innych propozycji Odzysku przeszły do okna miejsca („Inne…”)."
+    },
+    {
+      "type": "i18n",
+      "name": "rec.new_box",
+      "status": "usunięta celowo",
+      "proposal": "P4.5",
+      "reason": "„Nowe pudełko „NAZWA”” na żetonie Odzysku — propozycja nowego pudełka to wiersz „Dodaj pudełko” z nazwą (kreator)."
+    },
+    {
+      "type": "action",
+      "name": "q-kind",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Rodzaj ilości na karcie części („Dokładna / Około / Jest”) to radio wspólnej kontrolki ilości (qty.js) — zmiana rodzaju nie przerysowuje karty i nie potrzebuje czynności."
+    },
+    {
+      "type": "action",
+      "name": "q-save",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "„Zapisz” ilości na karcie to przycisk formularza `card-qty` (także Enter w polu liczby), nie czynność — wysyła to samo żądanie POST …/quantity co dotąd."
+    },
+    {
+      "type": "action",
+      "name": "manual-set",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Skróty „~10 … ~200” to `qty-step` wspólnej kontrolki ilości (qty.js)."
+    },
+    {
+      "type": "action",
+      "name": "manual-qkind",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Rodzaj ilości w ręcznym dodawaniu to radio wspólnej kontrolki ilości (qty.js); „Około” przy braku liczby dalej wstawia 10."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.change",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.check_title",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.check_kicker",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.nothing_more",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.photos_n",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.step_of",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.next",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.to_check",
+      "status": "usunięta celowo",
+      "proposal": "P5.4",
+      "reason": "Ręczne dodawanie na telefonie to jeden ekran z rozwijanym „Więcej pól” zamiast kreatora pięciu kroków (P5.4); ekran „Wszystko się zgadza?” zastępuje zdanie nad przyciskami."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.check_hint",
+      "status": "usunięta celowo",
+      "proposal": "P5.3",
+      "reason": "Zdanie nad przyciskami mówi teraz, czego brakuje do dodania od razu (`manual.missing`), albo że część trafi do magazynu od razu (`manual.direct_hint`); dawne „Asystent przygotuje kartę…” opisywało tylko drogę przez kolejkę."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.some_hint",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Zdanie „Nie liczysz…” należy teraz do wspólnej kontrolki ilości (`qty.some_hint`, ten sam tekst)."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.step.qty",
+      "status": "zmieniona celowo",
+      "proposal": "P5.4",
+      "reason": "Nagłówki kart ręcznego dodawania bez numerów kroków („Nazwa”, „Ilość”, „Pudełko”, „Więcej pól · opcjonalne”) — na telefonie nie ma już kreatora."
+    },
+    {
+      "type": "i18n",
+      "name": "manual.step.details",
+      "status": "zmieniona celowo",
+      "proposal": "P5.4",
+      "reason": "Nagłówki kart ręcznego dodawania bez numerów kroków („Nazwa”, „Ilość”, „Pudełko”, „Więcej pól · opcjonalne”) — na telefonie nie ma już kreatora."
+    },
+    {
+      "type": "action",
+      "name": "thing-qty",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Ilość rzeczy z kolejki to wspólna kontrolka ilości (qty.js): ± i skróty zmieniają pole (`qty-step`), zapis jest jeden — „Zapisz” (formularz `thing-qty`) albo sam przed „Rozpoznaj”."
+    },
+    {
+      "type": "form",
+      "name": "thing-qty",
+      "status": "zmieniona celowo",
+      "proposal": "P5.2",
+      "reason": "Formularz ilości rzeczy z kolejki ma rodzaj ilości (dokładna / około / jest) i wysyła `{qty, kind}`; zapis napisem „Zapisz” zamiast ikony bez podpisu."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.qty",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Podpis „Ilość sztuk” to wspólne „Ilość” (`card.quantity`) kontrolki ilości."
+    },
+    {
+      "type": "i18n",
+      "name": "thing.qty_save",
+      "status": "usunięta celowo",
+      "proposal": "P5.2",
+      "reason": "Ikona „Zapisz liczbę sztuk” to zwykły przycisk „Zapisz” (`card.save`)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.places.moved",
+      "status": "usunięta celowo",
+      "proposal": "P5.7",
+      "reason": "„Dobierz miejsca” niczego już nie przenosi (ADR-047: moved = 0, podpowiedź asystenta zostaje); dymek mówi o rzeczach bez miejsca i o propozycjach zastępczych (add.places.no_room)."
+    },
+    {
+      "type": "i18n",
+      "name": "add.places.no_room",
+      "status": "zmieniona celowo",
+      "proposal": "P5.7",
+      "reason": "Dymek „Dobierz miejsca” podaje też, ile rzeczy bez miejsca dostało propozycję zastępczą (`with_alternatives`), i mówi, że pudełko asystenta zostaje (ADR-047)."
+    },
+    {
+      "type": "action",
+      "name": "prop-approve-all-yes",
+      "status": "zmieniona celowo",
+      "proposal": "P5.8",
+      "reason": "„Zatwierdź wszystkie”: miejsca pokazane na kartach (zapisane, znane, proponowane) zapisuje się przed zatwierdzeniem każdej rzeczy; bez etykiet. Okno i dymek mówią, ile trafia do pudełek, a ile zostaje bez miejsca."
+    },
+    {
+      "type": "action",
+      "name": "prop-approve-sel",
+      "status": "zmieniona celowo",
+      "proposal": "P5.8",
+      "reason": "„Zatwierdź zaznaczone”: jak „Zatwierdź wszystkie” — pokazane miejsce idzie pierwsze, bez etykiet; tolerancja błędów na pozycję zostaje (podobna część zostaje zaznaczona)."
+    },
+    {
+      "type": "i18n",
+      "name": "chip.holds",
+      "status": "zmieniona celowo",
+      "proposal": "P6.2",
+      "reason": "„N rzeczy w środku” przestało być znaczkiem wiersza; to zwykły szary tekst „zawiera N” pod nazwą (klucz row.holds).",
+      "replaced_by": "row.holds"
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.empty_short",
+      "status": "zmieniona celowo",
+      "proposal": "P6.3",
+      "reason": "Spis pudełek nie pokazuje już licznika „pusto”; pasek zapełnienia zastępuje liczby."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.levels",
+      "status": "zmieniona celowo",
+      "proposal": "P6.3",
+      "reason": "Nagłówek spisu to teraz „Spis pudełek” (boxes.index)."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.pick_one",
+      "status": "zmieniona celowo",
+      "proposal": "P6.3",
+      "reason": "Wariant A pokazuje kafle zamiast prośby o wybór pudełka."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.trays",
+      "status": "zmieniona celowo",
+      "proposal": "P6.3",
+      "reason": "Spis nie pokazuje już licznika kuwet; zastępuje go pasek zapełnienia."
+    },
+    {
+      "type": "action",
+      "name": "box-fold",
+      "status": "usunięta celowo",
+      "proposal": "P6.3",
+      "reason": "Zwijanie gałęzi drzewa pudełek zniknęło razem z drzewem. Pudełka bez drzewa — wybór Piotra 2026-11-26, wariant A: półka z kafelkami zamiast spisu po lewej."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.tree",
+      "status": "usunięta celowo",
+      "proposal": "P6.3",
+      "reason": "Nazwa drzewa pudełek (opis dla czytnika ekranu) zniknęła razem z drzewem. Pudełka bez drzewa — wybór Piotra 2026-11-26, wariant A: półka z kafelkami zamiast spisu po lewej."
+    },
+    {
+      "type": "i18n",
+      "name": "boxes.no_box",
+      "status": "usunięta celowo",
+      "proposal": "P6.3",
+      "reason": "Wiersz „bez pudełka” pod drzewem zastąpił kafel „do odłożenia” na końcu półki. Pudełka bez drzewa — wybór Piotra 2026-11-26, wariant A: półka z kafelkami zamiast spisu po lewej."
+    },
+    {
+      "type": "i18n",
+      "name": "add.gallery_sent",
+      "status": "zmieniona celowo",
+      "proposal": "P6.8",
+      "reason": "Zdjęcia z galerii i z aparatu są wysyłane w tle: każde ma swój wiersz z postępem i własne powiadomienie „Zdjęcie wysłane”, więc zbiorcze „N zdjęć w »Do dokończenia«” nie jest już pokazywane; klucz zostaje w plikach tekstów."
+    },
+    {
+      "type": "i18n",
+      "name": "theme.toggle",
+      "status": "zmieniona celowo",
+      "proposal": "P6.5",
+      "reason": "Podpis szybkiego przełącznika motywu w menu bocznym mówi teraz, na który motyw przełączy („Przełącz na jasny motyw” / „Przełącz na ciemny motyw”) zamiast ogólnego „Jasny / ciemny” — etap 6B, 2026-11-26. Klucz został w plikach tekstów."
+    },
+    {
+      "type": "i18n",
+      "name": "add.way.photo",
+      "status": "usunięta celowo",
+      "proposal": "P8D.5",
+      "reason": "Kafel „Zdjęcie z telefonu” zniknął z ekranu „Do dodania” na komputerze, bo otwierał ten sam wybór pliku co „Z galerii” (etap 8D, 2026-11-27); na telefonie jest „Zrób zdjęcie” (klucz add.phone.take). Klucz usunięty z plików tekstów."
+    },
+    {
+      "type": "i18n",
+      "name": "add.way.photo_hint",
+      "status": "usunięta celowo",
+      "proposal": "P8D.5",
+      "reason": "Kafel „Zdjęcie z telefonu” zniknął z ekranu „Do dodania” na komputerze, bo otwierał ten sam wybór pliku co „Z galerii” (etap 8D, 2026-11-27); na telefonie jest „Zrób zdjęcie” (klucz add.phone.take). Klucz usunięty z plików tekstów."
+    },
+    {
+      "type": "i18n",
+      "name": "add.way.photo_precise",
+      "status": "usunięta celowo",
+      "proposal": "P8D.5",
+      "reason": "Kafel „Zdjęcie z telefonu” zniknął z ekranu „Do dodania” na komputerze, bo otwierał ten sam wybór pliku co „Z galerii” (etap 8D, 2026-11-27); na telefonie jest „Zrób zdjęcie” (klucz add.phone.take). Klucz usunięty z plików tekstów."
+    },
+    {
+      "type": "i18n",
+      "name": "set.look.camera_system_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P8D.5",
+      "reason": "Podpowiedź mówiła o kaflu „Zdjęcie z telefonu”, którego na komputerze już nie ma (etap 8D, 2026-11-27); teraz wskazuje przycisk „Zrób zdjęcie” na telefonie. Sens bez zmian."
+    },
+    {
+      "type": "i18n",
+      "name": "set.look.camera_precise_hint",
+      "status": "zmieniona celowo",
+      "proposal": "P8D.5",
+      "reason": "Podpowiedź mówiła o kaflu „Zdjęcie z telefonu”, którego na komputerze już nie ma (etap 8D, 2026-11-27); teraz wskazuje przycisk „Zrób zdjęcie” na telefonie. Sens bez zmian."
+    }
+  ]
+}

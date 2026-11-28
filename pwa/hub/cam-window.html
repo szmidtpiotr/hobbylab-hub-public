@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17181A">
+<title>HobbyLab Hub — camera</title>
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/hub/hub.css">
+<!-- The bench camera's live picture in a window of its own (Piotr, 2026-11-22):
+     opened from the live view or the viewfinder, to sit on another screen. -->
+<style>
+html,body{height:100%;margin:0}
+body.camwin{background:#17181A;overflow:hidden}
+.camwin .viewerhost{position:fixed;inset:0}
+.camwin .vpwrap{height:100vh;align-items:center}
+.camwin .vp{border-radius:0}
+.camwin .winbar{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;border-radius:10px;background:rgba(23,24,26,.86);opacity:0;transition:opacity .15s}
+.camwin:hover .winbar,.camwin .winbar:focus-within{opacity:1}
+.camwin .winmsg{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#EDE9E2;padding:24px;text-align:center}
+</style>
+</head>
+<body class="hl camwin">
+<div class="viewerhost" id="win-viewer"></div>
+<div class="winmsg" id="win-msg" hidden></div>
+<div class="winbar" id="win-bar"></div>
+<script type="module" src="/hub/cam-window.js"></script>
+</body>
+</html>

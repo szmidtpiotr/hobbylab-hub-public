@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#262420">
+<title>HobbyLab Hub</title>
+<meta name="description" content="HobbyLab Hub — the workshop's parts inventory: find a part, its box, add new ones, projects and the bench tools.">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="manifest" href="/hub/manifest.webmanifest">
+<link rel="preload" href="/hub/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/hub/hub.css?v=199">
+</head>
+<body class="hl">
+<a class="skip" id="skip" href="#view" data-act="skip"></a>
+<!-- HobbyLab Hub — the new shell (design: hobbylab-hub/design/, steps U1–U5).
+     It lives next to Warsztat until it can do everything Warsztat does. -->
+<div class="app" id="app">
+  <nav class="rail" id="rail"></nav>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="banner off" id="offline" role="status" hidden></div>
+    <main class="content" id="view" tabindex="-1"></main>
+  </div>
+  <nav class="tabs" id="tabs"></nav>
+</div>
+<div id="sheet" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<!-- Module files carry no version in their address: the shell asks for them
+     with no-cache below, so a deploy is picked up on the next load. -->
+<script type="module" src="/hub/hub.js?v=199"></script>
+</body>
+</html>

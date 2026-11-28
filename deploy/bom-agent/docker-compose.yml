@@ -1,0 +1,59 @@
+# bom-agent — nasza usługa obok Part-DB. Przykładowy katalog na hoście:
+# /opt/bom/agent.
+#
+# Osobny stos, nie dołożona usługa do stosu Part-DB, z dwóch powodów:
+# Part-DB aktualizuje się podbiciem tagu i nie chcemy przy tym ruszać
+# naszego kodu (ADR-002), a bom-agent i tak nie korzysta z sieci dockerowej
+# Part-DB — TRUSTED_HOSTS przepuszcza tylko adresy z listy, więc rozmawiamy
+# z nim po IP hosta, nie po nazwie usługi.
+#
+# Port 8091 wystawiony na LAN, bo NGINX Proxy Manager stoi na osobnej
+# maszynie — zawężenie do 127.0.0.1 odcięłoby proxy.
+
+services:
+  bom-agent:
+    build:
+      # From a clone: cd deploy/bom-agent && docker compose up -d --build
+      context: ../..
+      dockerfile: Dockerfile
+    image: bom-agent:local
+    container_name: bom-agent
+    restart: unless-stopped
+    ports:
+      - "8091:8091"
+    env_file:
+      - .env
+    environment:
+      TZ: Europe/Warsaw
+      # Adres instancji Part-DB, BEZ /api. Nazwa usługi dockerowej tu nie
+      # zadziała: Symfony odrzuca nieznany nagłówek Host (400 Bad Request).
+      PARTDB_URL: ${PARTDB_URL:-http://localhost:8090}
+      # Adres, pod którym usługa jest widoczna z zewnątrz. Trafia do
+      # załącznika ze zdjęciem intake'u przy części w Part-DB (#64), a otwiera
+      # go przeglądarka — więc adres kontenera ani localhost się tu nie nadają.
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8091}
+      # ic-tester (osobny komputer przy stanowisku) — pomiar elementu przy intake'u (ADR-026). Token
+      # (TESTER_TOKEN) jest sekretem i siedzi w .env, nie tutaj.
+      # Pusty adres = funkcja wyłączona.
+      TESTER_URL: ${TESTER_URL:-}
+      # Kadr — kamery stanowiska (ADR-025). Pusty = wyłączone.
+      KADR_URL: ${KADR_URL:-}
+    volumes:
+      # Kolejka intake i zdjęcia z telefonu. Katalog, nie wolumen nazwany —
+      # backup sprowadza się wtedy do skopiowania drzewa (jak przy Part-DB).
+      - ./data:/data
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://localhost:8091/health', timeout=4)
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

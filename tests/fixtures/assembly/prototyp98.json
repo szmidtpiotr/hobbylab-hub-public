@@ -1,0 +1,1235 @@
+{
+ "format": "hlbb-assembly",
+ "version": 1,
+ "title": "eBUS regulator — prototyp całej płytki (.98)",
+ "board": "płytka stykowa 830 pól",
+ "notes": "Górne szyny = strona kotła (V+ czerwona, V− niebieska). Dolne szyny = strona ESP (3V3, GND). NIE łączyć górnych z dolnymi.\n„Szyna” na stole = zasilacz lab. 20 V z ograniczeniem prądu 70 mA. Q1–Q3, BR1, WS2812B, DS18B20 narysowane jako ogólne kostki z nazwami nóżek.\nBR1 (DB107) ma nóżki co 2 dziurki — na rysunku co 1; wpinaj tak, by nóżki trafiły w podane kolumny.",
+ "ok": true,
+ "parts": [
+  {
+   "ref": "U3",
+   "kind": "module",
+   "kind_pl": "moduł",
+   "value": "ESP32-S3-DevKitC-1",
+   "bands": null
+  },
+  {
+   "ref": "PS1",
+   "kind": "module",
+   "kind_pl": "moduł",
+   "value": "Zasilacz lab. 20 V / 70 mA",
+   "bands": null
+  },
+  {
+   "ref": "F1",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "PTC 50 mA",
+   "bands": null
+  },
+  {
+   "ref": "D1",
+   "kind": "diode",
+   "kind_pl": "dioda",
+   "value": "P6KE33CA",
+   "bands": null
+  },
+  {
+   "ref": "BR1",
+   "kind": "dip",
+   "kind_pl": "układ scalony",
+   "value": "DB107",
+   "bands": null
+  },
+  {
+   "ref": "DZ1",
+   "kind": "diode",
+   "kind_pl": "dioda",
+   "value": "BZX55C11",
+   "bands": null
+  },
+  {
+   "ref": "DZ2",
+   "kind": "diode",
+   "kind_pl": "dioda",
+   "value": "1N4738A",
+   "bands": null
+  },
+  {
+   "ref": "Q1",
+   "kind": "header",
+   "kind_pl": "listwa goldpin",
+   "value": "BC547B",
+   "bands": null
+  },
+  {
+   "ref": "Q2",
+   "kind": "header",
+   "kind_pl": "listwa goldpin",
+   "value": "BC547B",
+   "bands": null
+  },
+  {
+   "ref": "Q3",
+   "kind": "header",
+   "kind_pl": "listwa goldpin",
+   "value": "BC337-40",
+   "bands": null
+  },
+  {
+   "ref": "R3",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "220 kΩ",
+   "bands": [
+    "czerwony",
+    "czerwony",
+    "żółty",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R4",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "330 Ω",
+   "bands": [
+    "pomarańczowy",
+    "pomarańczowy",
+    "brązowy",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R6",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "3,3 kΩ",
+   "bands": [
+    "pomarańczowy",
+    "pomarańczowy",
+    "czerwony",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R7",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "10 kΩ",
+   "bands": [
+    "brązowy",
+    "czarny",
+    "pomarańczowy",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "U1",
+   "kind": "dip",
+   "kind_pl": "układ scalony",
+   "value": "H11L1M",
+   "bands": null
+  },
+  {
+   "ref": "U2",
+   "kind": "dip",
+   "kind_pl": "układ scalony",
+   "value": "PC817",
+   "bands": null
+  },
+  {
+   "ref": "C1",
+   "kind": "cap",
+   "kind_pl": "kondensator ceramiczny",
+   "value": "100 nF",
+   "bands": null
+  },
+  {
+   "ref": "R5",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "1 kΩ",
+   "bands": [
+    "brązowy",
+    "czarny",
+    "czerwony",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R8",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "220 Ω",
+   "bands": [
+    "czerwony",
+    "czerwony",
+    "brązowy",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "C9",
+   "kind": "cap_e",
+   "kind_pl": "kondensator elektrolityczny",
+   "value": "47 µF",
+   "bands": null
+  },
+  {
+   "ref": "D3",
+   "kind": "diode",
+   "kind_pl": "dioda",
+   "value": "1N5817",
+   "bands": null
+  },
+  {
+   "ref": "R9",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "100 kΩ",
+   "bands": [
+    "brązowy",
+    "czarny",
+    "żółty",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R10",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "1 kΩ",
+   "bands": [
+    "brązowy",
+    "czarny",
+    "czerwony",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R11",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "1 kΩ",
+   "bands": [
+    "brązowy",
+    "czarny",
+    "czerwony",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R12",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "1 kΩ",
+   "bands": [
+    "brązowy",
+    "czarny",
+    "czerwony",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "LED1",
+   "kind": "led",
+   "kind_pl": "dioda LED",
+   "value": "żółta RX",
+   "bands": null
+  },
+  {
+   "ref": "LED2",
+   "kind": "led",
+   "kind_pl": "dioda LED",
+   "value": "czerwona TX",
+   "bands": null
+  },
+  {
+   "ref": "LED3",
+   "kind": "led",
+   "kind_pl": "dioda LED",
+   "value": "zielona zasil.",
+   "bands": null
+  },
+  {
+   "ref": "D4",
+   "kind": "diode",
+   "kind_pl": "dioda",
+   "value": "1N5817",
+   "bands": null
+  },
+  {
+   "ref": "R13",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "330 Ω",
+   "bands": [
+    "pomarańczowy",
+    "pomarańczowy",
+    "brązowy",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "R14",
+   "kind": "resistor",
+   "kind_pl": "rezystor",
+   "value": "4,7 kΩ",
+   "bands": [
+    "żółty",
+    "fioletowy",
+    "czerwony",
+    "złoty"
+   ]
+  },
+  {
+   "ref": "U4",
+   "kind": "header",
+   "kind_pl": "listwa goldpin",
+   "value": "WS2812B",
+   "bands": null
+  },
+  {
+   "ref": "U5",
+   "kind": "header",
+   "kind_pl": "listwa goldpin",
+   "value": "DS18B20",
+   "bands": null
+  },
+  {
+   "ref": "SW1",
+   "kind": "button",
+   "kind_pl": "przycisk",
+   "value": "BOOT",
+   "bands": null
+  },
+  {
+   "ref": "SW2",
+   "kind": "button",
+   "kind_pl": "przycisk",
+   "value": "RESET",
+   "bands": null
+  }
+ ],
+ "steps": [
+  {
+   "group": "zbierz",
+   "title": "Zbierz części",
+   "text": "Połóż przy płytce wszystko z listy i odhacz, gdy masz komplet.",
+   "details": [
+    "U3: moduł ESP32-S3-DevKitC-1",
+    "PS1: moduł Zasilacz lab. 20 V / 70 mA",
+    "F1: rezystor PTC 50 mA",
+    "D1: dioda P6KE33CA",
+    "BR1: układ scalony DB107",
+    "DZ1: dioda BZX55C11",
+    "DZ2: dioda 1N4738A",
+    "Q1: listwa goldpin BC547B",
+    "Q2: listwa goldpin BC547B",
+    "Q3: listwa goldpin BC337-40",
+    "R3: rezystor 220 kΩ (paski: czerwony–czerwony–żółty–złoty)",
+    "R4: rezystor 330 Ω (paski: pomarańczowy–pomarańczowy–brązowy–złoty)",
+    "R6: rezystor 3,3 kΩ (paski: pomarańczowy–pomarańczowy–czerwony–złoty)",
+    "R7: rezystor 10 kΩ (paski: brązowy–czarny–pomarańczowy–złoty)",
+    "U1: układ scalony H11L1M",
+    "U2: układ scalony PC817",
+    "C1: kondensator ceramiczny 100 nF",
+    "R5: rezystor 1 kΩ (paski: brązowy–czarny–czerwony–złoty)",
+    "R8: rezystor 220 Ω (paski: czerwony–czerwony–brązowy–złoty)",
+    "C9: kondensator elektrolityczny 47 µF",
+    "D3: dioda 1N5817",
+    "R9: rezystor 100 kΩ (paski: brązowy–czarny–żółty–złoty)",
+    "R10: rezystor 1 kΩ (paski: brązowy–czarny–czerwony–złoty)",
+    "R11: rezystor 1 kΩ (paski: brązowy–czarny–czerwony–złoty)",
+    "R12: rezystor 1 kΩ (paski: brązowy–czarny–czerwony–złoty)",
+    "LED1: dioda LED żółta RX",
+    "LED2: dioda LED czerwona TX",
+    "LED3: dioda LED zielona zasil.",
+    "D4: dioda 1N5817",
+    "R13: rezystor 330 Ω (paski: pomarańczowy–pomarańczowy–brązowy–złoty)",
+    "R14: rezystor 4,7 kΩ (paski: żółty–fioletowy–czerwony–złoty)",
+    "U4: listwa goldpin WS2812B",
+    "U5: listwa goldpin DS18B20",
+    "SW1: przycisk BOOT",
+    "SW2: przycisk RESET",
+    "Przewody: czerwony ×6, czarny ×10, żółty ×2, zielony ×2, niebieski ×4, pomarańczowy ×3, biały ×2, szary ×1, fioletowy ×1"
+   ],
+   "hl": [],
+   "id": "s01",
+   "n": 1
+  },
+  {
+   "group": "moduly",
+   "title": "BR1: układ scalony DB107",
+   "text": "Wepnij DB107 (BR1): nóżka 1 (~A) w f12, pierwszy rząd biegnie w prawo do f13, drugi rząd w e13–e12.",
+   "details": [
+    "Wycięcie albo kropka na obudowie = strona nóżki 1.",
+    "Dociśnij równo obie strony, nóżki łatwo się zaginają."
+   ],
+   "hl": [
+    "p-BR1"
+   ],
+   "id": "s02",
+   "n": 2
+  },
+  {
+   "group": "moduly",
+   "title": "U1: układ scalony H11L1M",
+   "text": "Wepnij H11L1M (U1): nóżka 1 (A) w e32, pierwszy rząd biegnie w lewo do e30, drugi rząd w f30–f32.",
+   "details": [
+    "Wycięcie albo kropka na obudowie = strona nóżki 1.",
+    "Dociśnij równo obie strony, nóżki łatwo się zaginają."
+   ],
+   "hl": [
+    "p-U1"
+   ],
+   "id": "s03",
+   "n": 3
+  },
+  {
+   "group": "moduly",
+   "title": "U2: układ scalony PC817",
+   "text": "Wepnij PC817 (U2): nóżka 1 (A) w f40, pierwszy rząd biegnie w prawo do f41, drugi rząd w e41–e40.",
+   "details": [
+    "Wycięcie albo kropka na obudowie = strona nóżki 1.",
+    "Dociśnij równo obie strony, nóżki łatwo się zaginają."
+   ],
+   "hl": [
+    "p-U2"
+   ],
+   "id": "s04",
+   "n": 4
+  },
+  {
+   "group": "niskie",
+   "title": "F1: rezystor PTC 50 mA",
+   "text": "Wepnij rezystor PTC 50 mA w h2 i h4. Kierunek obojętny.",
+   "details": [],
+   "hl": [
+    "p-F1"
+   ],
+   "id": "s05",
+   "n": 5
+  },
+  {
+   "group": "niskie",
+   "title": "D1: dioda P6KE33CA",
+   "text": "Wepnij diodę: anoda w i4, katoda (strona z paskiem) w i8.",
+   "details": [],
+   "hl": [
+    "p-D1"
+   ],
+   "id": "s06",
+   "n": 6
+  },
+  {
+   "group": "niskie",
+   "title": "D4: dioda 1N5817",
+   "text": "Wepnij diodę: anoda w g18, katoda (strona z paskiem) w g20.",
+   "details": [],
+   "hl": [
+    "p-D4"
+   ],
+   "id": "s07",
+   "n": 7
+  },
+  {
+   "group": "niskie",
+   "title": "R13: rezystor 330 Ω",
+   "text": "Wepnij rezystor 330 Ω w g26 i g22. Kierunek obojętny.",
+   "details": [
+    "Paski: pomarańczowy – pomarańczowy – brązowy – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R13"
+   ],
+   "id": "s08",
+   "n": 8
+  },
+  {
+   "group": "niskie",
+   "title": "R3: rezystor 220 kΩ",
+   "text": "Wepnij rezystor 220 kΩ w T+25 i a25. Kierunek obojętny.",
+   "details": [
+    "Paski: czerwony – czerwony – żółty – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R3"
+   ],
+   "id": "s09",
+   "n": 9
+  },
+  {
+   "group": "niskie",
+   "title": "R4: rezystor 330 Ω",
+   "text": "Wepnij rezystor 330 Ω w a26 i T-26. Kierunek obojętny.",
+   "details": [
+    "Paski: pomarańczowy – pomarańczowy – brązowy – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R4"
+   ],
+   "id": "s10",
+   "n": 10
+  },
+  {
+   "group": "niskie",
+   "title": "R14: rezystor 4,7 kΩ",
+   "text": "Wepnij rezystor 4,7 kΩ w h28 i B+28. Kierunek obojętny.",
+   "details": [
+    "Paski: żółty – fioletowy – czerwony – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R14"
+   ],
+   "id": "s11",
+   "n": 11
+  },
+  {
+   "group": "niskie",
+   "title": "R5: rezystor 1 kΩ",
+   "text": "Wepnij rezystor 1 kΩ w B+31 i j30. Kierunek obojętny.",
+   "details": [
+    "Paski: brązowy – czarny – czerwony – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R5"
+   ],
+   "id": "s12",
+   "n": 12
+  },
+  {
+   "group": "niskie",
+   "title": "DZ1: dioda BZX55C11",
+   "text": "Wepnij diodę: anoda w a32, katoda (strona z paskiem) w T+32.",
+   "details": [],
+   "hl": [
+    "p-DZ1"
+   ],
+   "id": "s13",
+   "n": 13
+  },
+  {
+   "group": "niskie",
+   "title": "R6: rezystor 3,3 kΩ",
+   "text": "Wepnij rezystor 3,3 kΩ w T+40 i a40. Kierunek obojętny.",
+   "details": [
+    "Paski: pomarańczowy – pomarańczowy – czerwony – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R6"
+   ],
+   "id": "s14",
+   "n": 14
+  },
+  {
+   "group": "niskie",
+   "title": "R8: rezystor 220 Ω",
+   "text": "Wepnij rezystor 220 Ω w B+40 i j40. Kierunek obojętny.",
+   "details": [
+    "Paski: czerwony – czerwony – brązowy – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R8"
+   ],
+   "id": "s15",
+   "n": 15
+  },
+  {
+   "group": "niskie",
+   "title": "D3: dioda 1N5817",
+   "text": "Wepnij diodę: anoda w h41, katoda (strona z paskiem) w B+41.",
+   "details": [],
+   "hl": [
+    "p-D3"
+   ],
+   "id": "s16",
+   "n": 16
+  },
+  {
+   "group": "niskie",
+   "title": "R9: rezystor 100 kΩ",
+   "text": "Wepnij rezystor 100 kΩ w i41 i B+43. Kierunek obojętny.",
+   "details": [
+    "Paski: brązowy – czarny – żółty – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R9"
+   ],
+   "id": "s17",
+   "n": 17
+  },
+  {
+   "group": "niskie",
+   "title": "DZ2: dioda 1N4738A",
+   "text": "Wepnij diodę: anoda w a44, katoda (strona z paskiem) w T+44.",
+   "details": [],
+   "hl": [
+    "p-DZ2"
+   ],
+   "id": "s18",
+   "n": 18
+  },
+  {
+   "group": "niskie",
+   "title": "R7: rezystor 10 kΩ",
+   "text": "Wepnij rezystor 10 kΩ w a45 i T-45. Kierunek obojętny.",
+   "details": [
+    "Paski: brązowy – czarny – pomarańczowy – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R7"
+   ],
+   "id": "s19",
+   "n": 19
+  },
+  {
+   "group": "niskie",
+   "title": "R10: rezystor 1 kΩ",
+   "text": "Wepnij rezystor 1 kΩ w g45 i g48. Kierunek obojętny.",
+   "details": [
+    "Paski: brązowy – czarny – czerwony – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R10"
+   ],
+   "id": "s20",
+   "n": 20
+  },
+  {
+   "group": "niskie",
+   "title": "R11: rezystor 1 kΩ",
+   "text": "Wepnij rezystor 1 kΩ w g52 i g55. Kierunek obojętny.",
+   "details": [
+    "Paski: brązowy – czarny – czerwony – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R11"
+   ],
+   "id": "s21",
+   "n": 21
+  },
+  {
+   "group": "niskie",
+   "title": "R12: rezystor 1 kΩ",
+   "text": "Wepnij rezystor 1 kΩ w B+59 i g59. Kierunek obojętny.",
+   "details": [
+    "Paski: brązowy – czarny – czerwony – złoty (czytaj od strony dalej od złotego)."
+   ],
+   "hl": [
+    "p-R12"
+   ],
+   "id": "s22",
+   "n": 22
+  },
+  {
+   "group": "wysokie",
+   "title": "U4: listwa goldpin WS2812B",
+   "text": "Wepnij WS2812B (U4): VDD w j20, DOUT w j21, DIN w j22, GND w j23.",
+   "details": [],
+   "hl": [
+    "p-U4"
+   ],
+   "id": "s23",
+   "n": 23
+  },
+  {
+   "group": "wysokie",
+   "title": "Q1: listwa goldpin BC547B",
+   "text": "Wepnij BC547B (Q1): C w c24, B w c25, E w c26.",
+   "details": [],
+   "hl": [
+    "p-Q1"
+   ],
+   "id": "s24",
+   "n": 24
+  },
+  {
+   "group": "wysokie",
+   "title": "Q2: listwa goldpin BC547B",
+   "text": "Wepnij BC547B (Q2): C w e25, B w e26, E w e27.",
+   "details": [],
+   "hl": [
+    "p-Q2"
+   ],
+   "id": "s25",
+   "n": 25
+  },
+  {
+   "group": "wysokie",
+   "title": "U5: listwa goldpin DS18B20",
+   "text": "Wepnij DS18B20 (U5): GND w j27, DQ w j28, VDD w j29.",
+   "details": [],
+   "hl": [
+    "p-U5"
+   ],
+   "id": "s26",
+   "n": 26
+  },
+  {
+   "group": "wysokie",
+   "title": "SW1: przycisk BOOT",
+   "text": "Wepnij przycisk okrakiem nad rowkiem: nóżki w e33, e35 (góra) i f33, f35 (dół).",
+   "details": [
+    "Jeśli nie wchodzi, obróć o 90° — nóżki są dalej od siebie w jedną stronę."
+   ],
+   "hl": [
+    "p-SW1"
+   ],
+   "id": "s27",
+   "n": 27
+  },
+  {
+   "group": "wysokie",
+   "title": "C1: kondensator ceramiczny 100 nF",
+   "text": "Wepnij kondensator 100 nF w B+34 i B-34. Kierunek obojętny.",
+   "details": [],
+   "hl": [
+    "p-C1"
+   ],
+   "id": "s28",
+   "n": 28
+  },
+  {
+   "group": "wysokie",
+   "title": "SW2: przycisk RESET",
+   "text": "Wepnij przycisk okrakiem nad rowkiem: nóżki w e36, e38 (góra) i f36, f38 (dół).",
+   "details": [
+    "Jeśli nie wchodzi, obróć o 90° — nóżki są dalej od siebie w jedną stronę."
+   ],
+   "hl": [
+    "p-SW2"
+   ],
+   "id": "s29",
+   "n": 29
+  },
+  {
+   "group": "wysokie",
+   "title": "C9: kondensator elektrolityczny 47 µF",
+   "text": "Wepnij kondensator: plus (dłuższa nóżka) w g41, minus w g43.",
+   "details": [
+    "Minus = nóżka od strony jasnego paska z kreskami na obudowie.",
+    "Odwrotnie wpięty elektrolit może się nagrzać i wybrzuszyć."
+   ],
+   "hl": [
+    "p-C9"
+   ],
+   "id": "s30",
+   "n": 30
+  },
+  {
+   "group": "wysokie",
+   "title": "Q3: listwa goldpin BC337-40",
+   "text": "Wepnij BC337-40 (Q3): C w c44, B w c45, E w c46.",
+   "details": [],
+   "hl": [
+    "p-Q3"
+   ],
+   "id": "s31",
+   "n": 31
+  },
+  {
+   "group": "wysokie",
+   "title": "LED1: dioda LED żółta RX",
+   "text": "Wepnij diodę LED: dłuższa nóżka (+) w h48, krótsza (−) w h50.",
+   "details": [
+    "Krótsza nóżka jest też od strony ściętej krawędzi obudowy."
+   ],
+   "hl": [
+    "p-LED1"
+   ],
+   "id": "s32",
+   "n": 32
+  },
+  {
+   "group": "wysokie",
+   "title": "LED2: dioda LED czerwona TX",
+   "text": "Wepnij diodę LED: dłuższa nóżka (+) w h55, krótsza (−) w h57.",
+   "details": [
+    "Krótsza nóżka jest też od strony ściętej krawędzi obudowy."
+   ],
+   "hl": [
+    "p-LED2"
+   ],
+   "id": "s33",
+   "n": 33
+  },
+  {
+   "group": "wysokie",
+   "title": "LED3: dioda LED zielona zasil.",
+   "text": "Wepnij diodę LED: dłuższa nóżka (+) w h59, krótsza (−) w h61.",
+   "details": [
+    "Krótsza nóżka jest też od strony ściętej krawędzi obudowy."
+   ],
+   "hl": [
+    "p-LED3"
+   ],
+   "id": "s34",
+   "n": 34
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód niebieski: a12 → T-11",
+   "text": "Przewód niebieski: z a12 do T-11.",
+   "details": [
+    "a12 — w tej kolumnie jest BR1.-.",
+    "Sieć: V-."
+   ],
+   "hl": [
+    "w-4"
+   ],
+   "id": "s35",
+   "n": 35
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: h23 → B-23",
+   "text": "Przewód czarny: z h23 do B-23.",
+   "details": [
+    "h23 — w tej kolumnie jest U4.GND.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-25"
+   ],
+   "id": "s36",
+   "n": 36
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód niebieski: a27 → T-27",
+   "text": "Przewód niebieski: z a27 do T-27.",
+   "details": [
+    "a27 — w tej kolumnie jest Q2.E.",
+    "Sieć: V-."
+   ],
+   "hl": [
+    "w-6"
+   ],
+   "id": "s37",
+   "n": 37
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: i27 → B-27",
+   "text": "Przewód czarny: z i27 do B-27.",
+   "details": [
+    "i27 — w tej kolumnie jest U5.GND.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-26"
+   ],
+   "id": "s38",
+   "n": 38
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: j31 → B-31",
+   "text": "Przewód czarny: z j31 do B-31.",
+   "details": [
+    "j31 — w tej kolumnie jest U1.GND.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-8"
+   ],
+   "id": "s39",
+   "n": 39
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: j35 → B-35",
+   "text": "Przewód czarny: z j35 do B-35.",
+   "details": [
+    "j35 — w tej kolumnie jest SW1.B2.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-20"
+   ],
+   "id": "s40",
+   "n": 40
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: j38 → B-37",
+   "text": "Przewód czarny: z j38 do B-37.",
+   "details": [
+    "j38 — w tej kolumnie jest SW2.B2.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-22"
+   ],
+   "id": "s41",
+   "n": 41
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód niebieski: a46 → T-46",
+   "text": "Przewód niebieski: z a46 do T-46.",
+   "details": [
+    "a46 — w tej kolumnie jest Q3.E.",
+    "Sieć: V-."
+   ],
+   "hl": [
+    "w-11"
+   ],
+   "id": "s42",
+   "n": 42
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: j50 → B-50",
+   "text": "Przewód czarny: z j50 do B-50.",
+   "details": [
+    "j50 — w tej kolumnie jest LED1.K.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-15"
+   ],
+   "id": "s43",
+   "n": 43
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: j57 → B-57",
+   "text": "Przewód czarny: z j57 do B-57.",
+   "details": [
+    "j57 — w tej kolumnie jest LED2.K.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-17"
+   ],
+   "id": "s44",
+   "n": 44
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czarny: j61 → B-61",
+   "text": "Przewód czarny: z j61 do B-61.",
+   "details": [
+    "j61 — w tej kolumnie jest LED3.K.",
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-18"
+   ],
+   "id": "s45",
+   "n": 45
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czerwony: a13 → T+13",
+   "text": "Przewód czerwony: z a13 do T+13.",
+   "details": [
+    "a13 — w tej kolumnie jest BR1.+.",
+    "Sieć: V+."
+   ],
+   "hl": [
+    "w-5"
+   ],
+   "id": "s46",
+   "n": 46
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czerwony: i29 → B+29",
+   "text": "Przewód czerwony: z i29 do B+29.",
+   "details": [
+    "i29 — w tej kolumnie jest U5.VDD.",
+    "Sieć: 3V3."
+   ],
+   "hl": [
+    "w-27"
+   ],
+   "id": "s47",
+   "n": 47
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód czerwony: j32 → B+32",
+   "text": "Przewód czerwony: z j32 do B+32.",
+   "details": [
+    "j32 — w tej kolumnie jest U1.VCC.",
+    "Sieć: 3V3."
+   ],
+   "hl": [
+    "w-9"
+   ],
+   "id": "s48",
+   "n": 48
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód żółty: j4 → j12",
+   "text": "Przewód żółty: z j4 do j12.",
+   "details": [
+    "j4 — w tej kolumnie jest F1.2, D1.A.",
+    "j12 — w tej kolumnie jest BR1.~A.",
+    "Sieć: A_F."
+   ],
+   "hl": [
+    "w-2"
+   ],
+   "id": "s49",
+   "n": 49
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód zielony: j8 → j13",
+   "text": "Przewód zielony: z j8 do j13.",
+   "details": [
+    "j8 — w tej kolumnie jest D1.K.",
+    "j13 — w tej kolumnie jest BR1.~B.",
+    "Sieć: BUS_B."
+   ],
+   "hl": [
+    "w-3"
+   ],
+   "id": "s50",
+   "n": 50
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód pomarańczowy: b24 → b31",
+   "text": "Przewód pomarańczowy: z b24 do b31.",
+   "details": [
+    "b24 — w tej kolumnie jest Q1.C.",
+    "b31 — w tej kolumnie jest U1.K.",
+    "Sieć: Q1C."
+   ],
+   "hl": [
+    "w-7"
+   ],
+   "id": "s51",
+   "n": 51
+  },
+  {
+   "group": "przewody",
+   "title": "Przewód pomarańczowy: b41 → b45",
+   "text": "Przewód pomarańczowy: z b41 do b45.",
+   "details": [
+    "b41 — w tej kolumnie jest U2.E.",
+    "b45 — w tej kolumnie jest Q3.B, R7.1.",
+    "Sieć: Q3B."
+   ],
+   "hl": [
+    "w-12"
+   ],
+   "id": "s52",
+   "n": 52
+  },
+  {
+   "group": "kable",
+   "title": "Przewód czarny: B-62 → U3.GND",
+   "text": "Przewód czarny: z B-62 do pin GND na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "Sieć: GND."
+   ],
+   "hl": [
+    "w-30",
+    "p-U3"
+   ],
+   "id": "s53",
+   "n": 53
+  },
+  {
+   "group": "kable",
+   "title": "Przewód czerwony: f18 → U3.5V",
+   "text": "Przewód czerwony: z f18 do pin 5V na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "f18 — w tej kolumnie jest D4.A.",
+    "Sieć: 5V."
+   ],
+   "hl": [
+    "w-23",
+    "p-U3"
+   ],
+   "id": "s54",
+   "n": 54
+  },
+  {
+   "group": "kable",
+   "title": "Przewód czerwony: B+62 → U3.3V3",
+   "text": "Przewód czerwony: z B+62 do pin 3V3 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "Sieć: 3V3."
+   ],
+   "hl": [
+    "w-29",
+    "p-U3"
+   ],
+   "id": "s55",
+   "n": 55
+  },
+  {
+   "group": "kable",
+   "title": "Przewód czerwony: f2 → PS1.+",
+   "text": "Przewód czerwony: z f2 do pin + na Zasilacz lab. 20 V / 70 mA (PS1).",
+   "details": [
+    "f2 — w tej kolumnie jest F1.1.",
+    "Sieć: BUS_A."
+   ],
+   "hl": [
+    "w-0",
+    "p-PS1"
+   ],
+   "id": "s56",
+   "n": 56
+  },
+  {
+   "group": "kable",
+   "title": "Przewód czarny: f8 → PS1.-",
+   "text": "Przewód czarny: z f8 do pin - na Zasilacz lab. 20 V / 70 mA (PS1).",
+   "details": [
+    "f8 — w tej kolumnie jest D1.K.",
+    "Sieć: BUS_B."
+   ],
+   "hl": [
+    "w-1",
+    "p-PS1"
+   ],
+   "id": "s57",
+   "n": 57
+  },
+  {
+   "group": "kable",
+   "title": "Przewód zielony: f26 → U3.GPIO5",
+   "text": "Przewód zielony: z f26 do pin GPIO5 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "f26 — w tej kolumnie jest R13.1.",
+    "Sieć: WSD."
+   ],
+   "hl": [
+    "w-24",
+    "p-U3"
+   ],
+   "id": "s58",
+   "n": 58
+  },
+  {
+   "group": "kable",
+   "title": "Przewód niebieski: g28 → U3.GPIO4",
+   "text": "Przewód niebieski: z g28 do pin GPIO4 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "g28 — w tej kolumnie jest U5.DQ, R14.1.",
+    "Sieć: DQ."
+   ],
+   "hl": [
+    "w-28",
+    "p-U3"
+   ],
+   "id": "s59",
+   "n": 59
+  },
+  {
+   "group": "kable",
+   "title": "Przewód biały: i30 → U3.GPIO18",
+   "text": "Przewód biały: z i30 do pin GPIO18 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "i30 — w tej kolumnie jest U1.VO, R5.2.",
+    "Sieć: RX18."
+   ],
+   "hl": [
+    "w-10",
+    "p-U3"
+   ],
+   "id": "s60",
+   "n": 60
+  },
+  {
+   "group": "kable",
+   "title": "Przewód biały: j33 → U3.GPIO0",
+   "text": "Przewód biały: z j33 do pin GPIO0 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "j33 — w tej kolumnie jest SW1.A2.",
+    "Sieć: BOOT."
+   ],
+   "hl": [
+    "w-19",
+    "p-U3"
+   ],
+   "id": "s61",
+   "n": 61
+  },
+  {
+   "group": "kable",
+   "title": "Przewód fioletowy: j36 → U3.RST",
+   "text": "Przewód fioletowy: z j36 do pin RST na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "j36 — w tej kolumnie jest SW2.A2.",
+    "Sieć: RST."
+   ],
+   "hl": [
+    "w-21",
+    "p-U3"
+   ],
+   "id": "s62",
+   "n": 62
+  },
+  {
+   "group": "kable",
+   "title": "Przewód szary: j43 → U3.GPIO17",
+   "text": "Przewód szary: z j43 do pin GPIO17 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "j43 — w tej kolumnie jest C9.-.",
+    "Sieć: TX17."
+   ],
+   "hl": [
+    "w-13",
+    "p-U3"
+   ],
+   "id": "s63",
+   "n": 63
+  },
+  {
+   "group": "kable",
+   "title": "Przewód żółty: j45 → U3.GPIO15",
+   "text": "Przewód żółty: z j45 do pin GPIO15 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "j45 — w tej kolumnie jest R10.1.",
+    "Sieć: LRX."
+   ],
+   "hl": [
+    "w-14",
+    "p-U3"
+   ],
+   "id": "s64",
+   "n": 64
+  },
+  {
+   "group": "kable",
+   "title": "Przewód pomarańczowy: j52 → U3.GPIO16",
+   "text": "Przewód pomarańczowy: z j52 do pin GPIO16 na ESP32-S3-DevKitC-1 (U3).",
+   "details": [
+    "j52 — w tej kolumnie jest R11.1.",
+    "Sieć: LTX."
+   ],
+   "hl": [
+    "w-16",
+    "p-U3"
+   ],
+   "id": "s65",
+   "n": 65
+  },
+  {
+   "group": "kontrola",
+   "title": "Kontrola przed zasilaniem",
+   "text": "Zanim podłączysz zasilanie, porównaj płytkę z obrazkiem i sprawdź multimetrem zwarcia.",
+   "details": [
+    "Przejdź kolumna po kolumnie z legendą obrazka.",
+    "Multimetr na ciągłość: między plusem a masą nie może piszczeć.",
+    "Dopiero potem podłącz USB albo zasilacz."
+   ],
+   "hl": [],
+   "id": "s66",
+   "n": 66
+  }
+ ],
+ "hash": "00ad90b112ef"
+}

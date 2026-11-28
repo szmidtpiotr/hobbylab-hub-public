@@ -1,0 +1,28 @@
+{
+  "id": "/hub2/",
+  "name": "HobbyLab Hub (new)",
+  "short_name": "HobbyLab new",
+  "description": "Workshop inventory: what you have, what it looks like and where it lies. Photos go to the Add queue, the assistant recognises them later.",
+  "start_url": "/hub2/",
+  "scope": "/hub2/",
+  "display": "standalone",
+  "background_color": "#262420",
+  "theme_color": "#262420",
+  "share_target": {
+    "action": "/hub2/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [{ "name": "photos", "accept": ["image/*"] }]
+    }
+  },
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
