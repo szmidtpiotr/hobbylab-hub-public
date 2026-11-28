@@ -18,9 +18,24 @@ polsku i opisuje drogę, jaką projekt przeszedł. Ta publiczna kopia nie ma his
   a człowiek zatwierdza propozycję („Zrób / Nie” z „Cofnij”),
 - projekty z listą części (BOM) i sprawdzaniem, czego brakuje,
 - narzędzia MCP dla agenta (`/mcp/`) i dla agentów zewnętrznych (`/agent-mcp/`, z kluczami),
-- opcjonalne przyrządy stanowiska (kamera, tester elementów) jako osobne usługi.
+- program stanowiska (`bench/`, Windows i Linux): łączy hub z asystentem (Claude Code),
+  drukarką etykiet i testerem akumulatorów.
 
-## Uruchomienie (Docker Compose)
+## Instalacja
+
+**Instrukcja krok po kroku dla osoby nietechnicznej: [`docs/INSTALACJA.md`](docs/INSTALACJA.md)**
+(serwer, program stanowiska na Windows i Linux, asystent AI).
+
+Skrót — na serwerze z Debianem lub Ubuntu:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/szmidtpiotr/hobbylab-hub-public/main/install.sh | sudo bash
+```
+
+Program stanowiska (komputer przy stole): katalog [`bench/`](bench/) — Windows `INSTALUJ.cmd`,
+Linux `bash bench/install-linux.sh`.
+
+## Uruchomienie ręczne (Docker Compose)
 
 ```bash
 git clone https://github.com/szmidtpiotr/hobbylab-hub-public.git
@@ -81,9 +96,22 @@ is in Polish and describes how the project evolved. This public copy has no comm
   and a human approves the proposal (approve / reject, with undo),
 - projects with a bill of materials and a check of what is missing,
 - MCP tools for the agent (`/mcp/`) and for external agents (`/agent-mcp/`, with keys),
-- optional bench devices (camera, component tester) as separate services.
+- a bench program (`bench/`, Windows and Linux) that links the hub with the assistant
+  (Claude Code), a label printer and a battery tester.
 
-### Running with Docker Compose
+### Install
+
+On a Debian or Ubuntu server:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/szmidtpiotr/hobbylab-hub-public/main/install.sh | sudo bash
+```
+
+Running it again updates the hub. The bench program (the PC at the workbench) is in
+[`bench/`](bench/): `INSTALUJ.cmd` on Windows, `bash bench/install-linux.sh` on Linux.
+The step-by-step guide [`docs/INSTALACJA.md`](docs/INSTALACJA.md) is in Polish.
+
+### Running with Docker Compose manually
 
 ```bash
 git clone https://github.com/szmidtpiotr/hobbylab-hub-public.git

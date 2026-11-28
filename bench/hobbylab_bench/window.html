@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HobbyLab Bench</title>
+<style>
+  :root { --bg:#f2f0ea; --card:#e8e4dc; --ink:#1d1d1b; --mut:#6b675f; --acc:#e3a33b; --ok:#2f8f6b; --bad:#c2502f; --line:#d6d1c6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 18px 60px; display:flex; flex-direction:column; gap:16px; }
+  h1 { font-size: 26px; margin: 0; }
+  h2 { font-size: 17px; margin: 0 0 8px; }
+  .card { background:var(--card); border-radius:14px; padding:18px 20px; display:flex; flex-direction:column; gap:10px; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .grow { flex:1; }
+  .mut { color:var(--mut); font-size:13px; }
+  .pill { display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--mut); }
+  .on .dot { background:var(--ok); } .bad .dot { background:var(--bad); } .busy .dot { background:var(--acc); }
+  button, .btn { font:inherit; border:1px solid var(--line); background:#fff; border-radius:10px; padding:8px 14px; cursor:pointer; color:var(--ink); text-decoration:none; }
+  button.pri { background:var(--acc); border-color:var(--acc); font-weight:600; }
+  button:disabled { opacity:.5; cursor:default; }
+  input[type=text] { font:inherit; padding:9px 12px; border:1px solid var(--line); border-radius:10px; width:100%; background:#fff; }
+  label.fld { display:flex; flex-direction:column; gap:4px; font-size:13px; font-weight:600; }
+  .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .tile { background:#f6f4ef; border-radius:10px; padding:10px 12px; }
+  .tile b { font-size:22px; display:block; }
+  .err { color:var(--bad); font-size:13px; }
+  ul { margin:0; padding-left:18px; }
+  details summary { cursor:pointer; color:var(--mut); font-size:13px; }
+</style>
+</head>
+<body>
+<main id="app"><p class="mut">…</p></main>
+<script>
+const PL = ('__LANG__' || navigator.language || '').toLowerCase().startsWith('pl');
+const T = PL ? {
+  title: 'Stanowisko HobbyLab', connected: 'Połączone z hubem', offline: 'Brak połączenia z hubem', unpaired: 'Niesparowane',
+  pair_title: 'Połącz ten komputer z hubem', pair_hint: 'W hubie: Ustawienia → Moduły stołu → „Dodaj stanowisko”. Hub pokaże kod ważny 10 minut.',
+  hub_url: 'Adres huba', code: 'Kod z huba', name: 'Nazwa tego komputera', pair: 'Połącz',
+  open_hub: 'Otwórz hub', schedule: 'Harmonogram w hubie', assistant: 'Asystent (Claude Code)',
+  claude_ok: 'Claude Code {v} — gotowy', claude_bad: 'Problem z Claude Code: {e}', recheck: 'Sprawdź ponownie',
+  use_me: 'Ten komputer uruchamia asystenta', pause: 'Wstrzymaj asystenta',
+  waiting: 'czeka', k_recognize: 'Zdjęcia do rozpoznania', k_rate: 'Do oceny', k_enrich: 'Dane od dostawców',
+  run_recognize: 'Sprawdź nowe części', run_rate: 'Oceń części', run_enrich: 'Uzupełnij od dostawców', datasheets: 'Pobierz brakujące datasheety',
+  running: 'Pracuje teraz: {k} (od {t})', last: 'Ostatni przebieg: {k} — {s}', devices: 'Urządzenia przy stole',
+  no_devices: 'Nic nie wykryto.', autostart: 'Ikona w pasku startuje razem z pulpitem', repair: 'Połącz z innym hubem / sparuj ponownie',
+  w_started: 'Asystent ruszył.', w_after_current: 'Asystent weźmie to po bieżącym przebiegu.', w_offline: 'Komputer asystenta jest offline.',
+  w_no_bench: 'Najpierw zaznacz „Ten komputer uruchamia asystenta”.', w_no_agent: 'Claude Code nie jest gotowy.', w_paused: 'Asystent jest wstrzymany.',
+  w_nothing: 'Nic nie czeka.', created: 'Zlecone dla {n} części. ', not_assistant: 'Asystenta uruchamia inny komputer.',
+} : {
+  title: 'HobbyLab Bench', connected: 'Connected to the hub', offline: 'Not connected to the hub', unpaired: 'Not paired',
+  pair_title: 'Connect this computer to the hub', pair_hint: 'In the hub: Settings → Bench modules → “Add bench”. The hub shows a code valid for 10 minutes.',
+  hub_url: 'Hub address', code: 'Code from the hub', name: 'Name of this computer', pair: 'Connect',
+  open_hub: 'Open the hub', schedule: 'Schedule in the hub', assistant: 'Assistant (Claude Code)',
+  claude_ok: 'Claude Code {v} — ready', claude_bad: 'Claude Code problem: {e}', recheck: 'Check again',
+  use_me: 'This computer runs the assistant', pause: 'Pause the assistant',
+  waiting: 'waiting', k_recognize: 'Photos to recognise', k_rate: 'To rate', k_enrich: 'Supplier data',
+  run_recognize: 'Check new parts', run_rate: 'Rate parts', run_enrich: 'Fill from suppliers', datasheets: 'Fetch missing datasheets',
+  running: 'Working now: {k} (since {t})', last: 'Last round: {k} — {s}', devices: 'Devices at the bench',
+  no_devices: 'Nothing found.', autostart: 'The tray icon starts with the desktop', repair: 'Connect to another hub / pair again',
+  w_started: 'The assistant has started.', w_after_current: 'The assistant will take it after the current round.', w_offline: 'The assistant computer is offline.',
+  w_no_bench: 'First tick “This computer runs the assistant”.', w_no_agent: 'Claude Code is not ready.', w_paused: 'The assistant is paused.',
+  w_nothing: 'Nothing waits.', created: 'Asked for {n} parts. ', not_assistant: 'Another computer runs the assistant.',
+};
+const t = (k, v = {}) => (T[k] || k).replace(/\{(\w+)\}/g, (_, n) => v[n] ?? '');
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+let S = null, msg = '', err = '', showRepair = false, typing = false;
+
+async function api(method, url, body) {
+  const r = await fetch(url, {method, headers: {'Content-Type': 'application/json'}, body: body ? JSON.stringify(body) : undefined});
+  const out = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(out.detail || r.statusText);
+  return out;
+}
+async function load() {
+  try { S = await api('GET', '/api/status'); err = ''; } catch (e) { err = e.message; }
+  if (!typing) render();
+}
+function pairForm() {
+  return `<form class="card" id="pair"><h2>${esc(t('pair_title'))}</h2><p class="mut">${esc(t('pair_hint'))}</p>
+    <label class="fld">${esc(t('hub_url'))}<input type="text" name="hub_url" value="${esc(S.hub_url || '')}" placeholder="http://hub-address:8091"></label>
+    <label class="fld">${esc(t('code'))}<input type="text" name="code" autocomplete="off" style="text-transform:uppercase"></label>
+    <label class="fld">${esc(t('name'))}<input type="text" name="name" value="${esc(S.name)}"></label>
+    <div class="row"><button class="pri" type="submit">${esc(t('pair'))}</button></div></form>`;
+}
+function render() {
+  const app = document.getElementById('app');
+  if (!S) { app.innerHTML = err ? `<p class="err">${esc(err)}</p>` : '<p class="mut">…</p>'; return; }
+  const link = !S.paired ? ['bad', t('unpaired')] : S.connected ? ['on', t('connected')] : ['bad', `${t('offline')}${S.link_error && S.link_error !== 'unpaired' ? ` — ${S.link_error}` : ''}`];
+  let html = `<div class="row"><h1 class="grow">${esc(t('title'))}</h1><span class="mut">v${esc(S.version)}</span></div>
+    <div class="row"><span class="pill ${link[0]}"><span class="dot"></span>${esc(link[1])}</span>
+      ${S.paired ? `<span class="mut">${esc(S.name)} · ${esc(S.hub_url)}</span>` : ''}</div>
+    ${msg ? `<div class="card"><b>${esc(msg)}</b></div>` : ''}${err ? `<p class="err">${esc(err)}</p>` : ''}`;
+  if (!S.paired || S.link_error === 'unpaired') { app.innerHTML = html + pairForm(); bindPair(); return; }
+  const a = S.assistant || {}, h = S.hub;
+  const ready = a.ok ? ['on', t('claude_ok', {v: a.version})] : ['bad', t('claude_bad', {e: a.error || '—'})];
+  const kinds = ['recognize', 'rate', 'enrich'];
+  html += `<section class="card"><div class="row"><h2 class="grow">${esc(t('assistant'))}</h2>
+      <a class="btn" href="${esc(S.hub_url)}/hub/#/settings" target="_blank">${esc(t('schedule'))}</a>
+      <a class="btn" href="${esc(S.hub_url)}/hub/" target="_blank">${esc(t('open_hub'))}</a></div>
+    <div class="row"><span class="pill ${ready[0]}"><span class="dot"></span>${esc(ready[1])}</span>
+      ${a.ok ? '' : `<button data-act="recheck">${esc(t('recheck'))}</button>`}</div>
+    ${h ? `<label class="row"><input type="checkbox" data-act="use_me" ${h.is_assistant ? 'checked' : ''}> ${esc(t('use_me'))}</label>
+      ${h.is_assistant ? `<label class="row"><input type="checkbox" data-act="pause" ${h.paused ? 'checked' : ''}> ${esc(t('pause'))}</label>` : `<p class="mut">${esc(t('not_assistant'))}</p>`}
+      <div class="tiles">${kinds.map((k) => `<div class="tile"><span class="mut">${esc(t('k_' + k))}</span><b>${h.pending[k] ?? 0}</b>
+        <button data-act="run" data-v="${k}" ${h.pending[k] ? '' : 'disabled'}>${esc(t('run_' + k))}</button></div>`).join('')}</div>
+      <div class="row"><button data-act="datasheets">${esc(t('datasheets'))}</button></div>
+      ${S.running ? `<p class="pill busy"><span class="dot"></span>${esc(t('running', {k: t('k_' + S.running.kind), t: S.running.started.slice(11, 16)}))}</p>` : ''}
+      ${h.last ? `<p class="mut">${esc(t('last', {k: t('k_' + h.last.kind), s: h.last.summary || h.last.state}))}</p>` : ''}`
+    : S.hub_error ? `<p class="err">${esc(S.hub_error)}</p>` : ''}</section>`;
+  const devs = S.devices || [];
+  html += `<section class="card"><h2>${esc(t('devices'))}</h2>${devs.length ? `<ul>${devs.map((d) => `<li>${esc(d.name || d.path)} <span class="mut">${esc(d.kind || '')}</span></li>`).join('')}</ul>` : `<p class="mut">${esc(t('no_devices'))}</p>`}</section>`;
+  html += `<section class="card">${S.autostart_supported ? `<label class="row"><input type="checkbox" data-act="autostart" ${S.autostart ? 'checked' : ''}> ${esc(t('autostart'))}</label>` : ''}
+    <details ${showRepair ? 'open' : ''}><summary data-act="repair">${esc(t('repair'))}</summary></details></section>`;
+  if (showRepair) html += pairForm();
+  app.innerHTML = html;
+  bindPair();
+}
+function bindPair() {
+  const form = document.getElementById('pair');
+  if (!form) return;
+  form.addEventListener('focusin', () => { typing = true; });
+  form.addEventListener('focusout', () => { typing = false; });
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const d = new FormData(form);
+    try {
+      await api('POST', '/api/pair', {hub_url: d.get('hub_url'), code: String(d.get('code')).trim().toUpperCase(), name: d.get('name')});
+      msg = ''; err = ''; showRepair = false; typing = false;
+    } catch (e) { err = e.message; }
+    setTimeout(load, 1500); render();
+  });
+}
+document.addEventListener('click', async (ev) => {
+  const el = ev.target.closest('[data-act]');
+  if (!el || el.type === 'checkbox') return;
+  const act = el.dataset.act;
+  try {
+    if (act === 'recheck') await api('POST', '/api/recheck');
+    if (act === 'repair') { ev.preventDefault(); showRepair = !showRepair; render(); return; }
+    if (act === 'run') { const out = await api('POST', '/api/hub', {op: 'run', kind: el.dataset.v}); msg = t('w_' + out.status); }
+    if (act === 'datasheets') { const out = await api('POST', '/api/hub', {op: 'datasheets'}); msg = t('created', {n: out.created}) + t('w_' + out.status); }
+    err = '';
+  } catch (e) { err = e.message; }
+  load();
+});
+document.addEventListener('change', async (ev) => {
+  const el = ev.target;
+  if (el.type !== 'checkbox' || !el.dataset.act) return;
+  try {
+    if (el.dataset.act === 'use_me') await api('POST', '/api/hub', {op: 'use_me', on: el.checked});
+    if (el.dataset.act === 'pause') await api('POST', '/api/hub', {op: 'pause', paused: el.checked});
+    if (el.dataset.act === 'autostart') await api('POST', '/api/autostart', {on: el.checked});
+    err = '';
+  } catch (e) { err = e.message; }
+  load();
+});
+load();
+setInterval(load, 4000);
+</script>
+</body>
+</html>

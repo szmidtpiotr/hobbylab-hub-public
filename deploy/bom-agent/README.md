@@ -25,6 +25,15 @@ deploy/bom-agent/
 Port 8091 jest wystawiony na sieć lokalną, żeby reverse proxy (np. na innej maszynie) mogło
 go dosięgnąć. HTTPS jest potrzebny dla aparatu w PWA na telefonie.
 
+## HTTPS (opcjonalnie)
+
+Bez HTTPS działa wszystko poza dyktowaniem głosem w czacie i instalacją huba jako aplikacji na
+telefonie (przeglądarka pozwala na mikrofon i service worker tylko pod `https://` albo
+`localhost`). Najprościej: reverse proxy z certyfikatem (np. Caddy albo Nginx Proxy Manager)
+na domenę lub poddomenę wskazującą serwer, przekierowanie na `http://<serwer>:8091`, a w `.env`
+`PUBLIC_BASE_URL=https://twoja-domena` i `HUB_PUBLIC_URL=https://twoja-domena/hub`, potem
+`docker compose up -d`.
+
 ## `.env`
 
 Pełna lista z opisem: [`../../.env.example`](../../.env.example). Najważniejsze:

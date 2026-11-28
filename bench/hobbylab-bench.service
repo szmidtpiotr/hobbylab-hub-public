@@ -1,0 +1,12 @@
+[Unit]
+Description=HobbyLab Bench — the bench PC's link to HobbyLab Hub (ADR-030)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/hobbylab-bench
+ExecStart=/usr/bin/python3 -m hobbylab_bench run
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
